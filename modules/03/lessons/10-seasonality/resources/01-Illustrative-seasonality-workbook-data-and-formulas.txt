@@ -1,0 +1,21 @@
+Financial Modeling and Forecasting in Excel — Lesson 10: Seasonality
+Resource: Illustrative seasonality workbook data and formulas
+Purpose: Reproduce the demonstrated quarterly allocation in Excel. Formula-reference and fill behavior follow Microsoft’s Excel documentation. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/consolidate-data-in-multiple-worksheets?utm_source=openai))
+
+Create three worksheets named PatternSource, CustomerPlan, and Seasonality. All figures below are illustrative, not company actuals.
+
+PatternSource: A1 Quarter; B1 2025 units. A2:A5 Q1,Q2,Q3,Q4. B2:B5 180,225,270,225. B6 =SUM(B2:B5).
+
+CustomerPlan: A1 Quarter; B1 2026 pre-season units. A2:A5 Q1,Q2,Q3,Q4. B2:B5 270,300,330,300. B6 =SUM(B2:B5). These four values stand in for the output of a customer forecast that does not already include this seasonal demand pattern.
+
+Seasonality headers: A1 Quarter; B1 2025 units; C1 2025 share; D1 Seasonal index; E1 2026 baseline units; F1 Unscaled weight; G1 Allocated units; H1 Price per unit; I1 Activity value. A2:A5 Q1,Q2,Q3,Q4. A6 Total.
+
+Enter in row 2 and fill each formula through row 5: B2 =PatternSource!B2; C2 =B2/$B$6; D2 =C2*4; E2 =CustomerPlan!B2; F2 =E2*D2; G2 =F2*$E$6/$F$6; H2 =$H$7; I2 =G2*H2.
+
+Totals and input: B6 =SUM(B2:B5); C6 =SUM(C2:C5); D6 =AVERAGE(D2:D5); E6 =SUM(E2:E5); F6 =SUM(F2:F5); G6 =SUM(G2:G5); I6 =SUM(I2:I5). A7 2026 price per unit; H7 50. A8 Allocation difference; G8 =G6-E6.
+
+Documentation: A9 Pattern source; B9 Illustrative 2025 quarterly unit activity. A10 Reference period; B10 2025 Q1–Q4. A11 Applies to; B11 2026 unit volume only. A12 Planning owner; B12 Case planning team (illustrative). A13 Rationale; B13 Comparable quarterly activity; review unusual orders.
+
+Expected checks: B6 900; C6 100%; D2:D5 0.8,1.0,1.2,1.0; D6 1.0; E6 1200; F2:F5 216,300,396,300; F6 1212; G6 1200; G8 0; I6 $60,000. Do not round the G-column formulas; displayed quarterly values may be formatted to two decimal places. Replace illustrative inputs and documentation with your case’s own supported values.
+
+Verified course plan date: 2026-11-04

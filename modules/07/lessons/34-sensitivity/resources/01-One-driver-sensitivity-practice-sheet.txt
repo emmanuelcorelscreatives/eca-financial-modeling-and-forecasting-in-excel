@@ -1,0 +1,27 @@
+Financial Modeling and Forecasting in Excel — Lesson 34: Sensitivity
+Resource: One-driver sensitivity practice sheet
+Purpose: Recreate the Excel demonstration and check the direction and size of each cash movement.
+
+Enter these cells on one Excel worksheet:
+A2 Beginning cash | B2 100000
+A3 Units sold | B3 20000
+A4 Price per unit | B4 50
+A5 Share of this year's sales collected | B5 90%
+A6 Cash payments during year | B6 900000
+A8 Year-end cash | B8 =B2+B3*B4*B5-B6
+
+Price test:
+D2 Price per unit | E2 =$B$8 | F2 Change from base
+D3 45 | D4 50 | D5 55
+Select D2:E5. Choose Data > What-If Analysis > Data Table. Leave Row input cell blank; set Column input cell to $B$4. Enter F3 =E3-$B$8 and fill through F5.
+Expected E3:E5: 10000, 100000, 190000. Expected F3:F5: -90000, 0, 90000.
+
+Collection test:
+G2 Share collected | H2 =$B$8 | I2 Change from base
+G3 80% | G4 90% | G5 100%
+Select G2:H5. Choose Data > What-If Analysis > Data Table. Leave Row input cell blank; set Column input cell to $B$5. Enter I3 =H3-$B$8 and fill through I5.
+Expected H3:H5: 0, 100000, 200000. Expected I3:I5: -100000, 0, 100000.
+
+Check that B8, E4, and H4 each equal 100000. Format cash cells as dollars and keep percentage entries formatted as percentages.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,108 @@
+Financial Modeling and Forecasting in Excel — Lesson 22: Debt schedule
+Resource: Debt Schedule Build Worksheet
+Purpose: Provides the complete case assumptions, worksheet layout, formulas, and expected results for rebuilding the demonstrated debt schedule in Excel.
+
+ASSUMPTIONS SHEET
+
+Cell	Value or formula	Display
+A1	Debt assumptions	Debt assumptions
+A3	Facility	Facility
+B3	Opening balance	Opening balance
+C3	Annual rate	Annual rate
+D3	Borrowing timing	Borrowing timing
+E3	Repayment timing	Repayment timing
+F3	Monthly repayment	Monthly repayment
+G3	First repayment	First repayment
+A4	Term Loan A	Term Loan A
+B4	300000	$300,000
+C4	0.084	8.4%
+D4	Month-end	Month-end
+E4	Month-end	Month-end
+F4	20000	$20,000
+G4	1/31/2027	Jan-27
+A5	Equipment Loan	Equipment Loan
+B5	0	$0
+C5	0.096	9.6%
+D5	Month-end	Month-end
+E5	Month-end	Month-end
+F5	10000	$10,000
+G5	4/30/2027	Apr-27
+A8	Planned borrowings	Planned borrowings
+B8	1/31/2027	Jan-27
+C8	2/28/2027	Feb-27
+D8	3/31/2027	Mar-27
+E8	4/30/2027	Apr-27
+F8	5/31/2027	May-27
+G8	6/30/2027	Jun-27
+A9	Term Loan A	Term Loan A
+B9:G9	0	$0 in every period
+A10	Equipment Loan	Equipment Loan
+B10	0	$0
+C10	0	$0
+D10	120000	$120,000
+E10:G10	0	$0 in every period
+A13	Interest convention	Interest convention
+B13	Beginning balance × annual rate ÷ 12	Beginning balance × annual rate ÷ 12
+A14	Movement timing	Movement timing
+B14	Borrowings and repayments occur at month-end	Borrowings and repayments occur at month-end
+
+DEBT_SCHEDULE SHEET
+
+Cell	Formula or label	Copy instruction
+A1	Debt schedule	Do not copy
+B3	=Assumptions!B8	Copy through G3
+A5	Term Loan A	Do not copy
+A6	Beginning balance	Do not copy
+A7	Borrowings	Do not copy
+A8	Repayments	Do not copy
+A9	Ending balance	Do not copy
+A10	Interest expense	Do not copy
+A11	Roll-forward check	Do not copy
+B6	=Assumptions!$B$4	First period only
+C6	=B9	Copy through G6
+B7	=Assumptions!B9	Copy through G7
+B8	=MIN(B6+B7,IF(B$3>=Assumptions!$G$4,Assumptions!$F$4,0))	Copy through G8
+B9	=B6+B7-B8	Copy through G9
+B10	=B6*Assumptions!$C$4/12	Copy through G10
+B11	=B6+B7-B8-B9	Copy through G11
+A13	Equipment Loan	Do not copy
+A14	Beginning balance	Do not copy
+A15	Borrowings	Do not copy
+A16	Repayments	Do not copy
+A17	Ending balance	Do not copy
+A18	Interest expense	Do not copy
+A19	Roll-forward check	Do not copy
+B14	=Assumptions!$B$5	First period only
+C14	=B17	Copy through G14
+B15	=Assumptions!B10	Copy through G15
+B16	=MIN(B14+B15,IF(B$3>=Assumptions!$G$5,Assumptions!$F$5,0))	Copy through G16
+B17	=B14+B15-B16	Copy through G17
+B18	=B14*Assumptions!$C$5/12	Copy through G18
+B19	=B14+B15-B16-B17	Copy through G19
+A21	Total debt	Do not copy
+A22	Beginning balance	Do not copy
+A23	Borrowings	Do not copy
+A24	Repayments	Do not copy
+A25	Ending balance	Do not copy
+A26	Interest expense	Do not copy
+A28	Roll-forward check	Do not copy
+B22	=SUM(B6,B14)	Copy through G22
+B23	=SUM(B7,B15)	Copy through G23
+B24	=SUM(B8,B16)	Copy through G24
+B25	=SUM(B9,B17)	Copy through G25
+B26	=SUM(B10,B18)	Copy through G26
+B28	=B22+B23-B24-B25	Copy through G28
+
+EXPECTED TOTAL-DEBT RESULTS
+
+Line	Jan-27	Feb-27	Mar-27	Apr-27	May-27	Jun-27
+Beginning balance	300000	280000	260000	360000	330000	300000
+Borrowings	0	0	120000	0	0	0
+Repayments	20000	20000	20000	30000	30000	30000
+Ending balance	280000	260000	360000	330000	300000	270000
+Interest expense	2100	1960	1820	2640	2420	2200
+Roll-forward check	0	0	0	0	0	0
+
+Six-month total interest expense: 13140
+
+Verified course plan date: 2026-11-04

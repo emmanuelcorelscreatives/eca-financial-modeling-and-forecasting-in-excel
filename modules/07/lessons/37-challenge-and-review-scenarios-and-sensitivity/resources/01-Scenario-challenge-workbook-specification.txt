@@ -1,0 +1,17 @@
+Financial Modeling and Forecasting in Excel — Lesson 37: Challenge and review: Scenarios and sensitivity
+Resource: Scenario challenge workbook specification
+Purpose: Reproduce the small illustrative workbook and its deliberately misrouted Downside revenue selection.
+
+Use one consistent illustrative money unit. Create four Excel worksheets named Scenarios, Assumptions, Statements, and Review.
+
+Scenarios: B2 is a data-validation list containing Base, Upside, Downside; its starting value is Base. A5=Driver; B5=Base; C5=Upside; D5=Downside. A6=Revenue; B6=300; C6=345; D6=240. A7=Cash operating costs; B7=240; C7=264; D7=228. A8=Depreciation; B8:D8=10. A9=Interest; B9:D9=4. A10=Capital spending; B10:D10=20.
+
+Assumptions: B2 =Scenarios!B2. Seed B6 with =IF(Scenarios!$B$2="Downside",Scenarios!B6,INDEX(Scenarios!$B6:$D6,1,MATCH(Scenarios!$B$2,Scenarios!$B$5:$D$5,0))). B7 =INDEX(Scenarios!$B7:$D7,1,MATCH(Scenarios!$B$2,Scenarios!$B$5:$D$5,0)). Use the corresponding source row in that same formula pattern for B8, B9, and B10. Label B6:B10's adjacent cells Selected revenue, Selected cash operating costs, Selected depreciation, Selected interest, and Selected capital spending. The repair is to replace B6 with =INDEX(Scenarios!$B6:$D6,1,MATCH(Scenarios!$B$2,Scenarios!$B$5:$D$5,0)).
+
+Statements: B3 =Assumptions!B6 (revenue); B4 =Assumptions!B7 (cash operating costs); B5 =Assumptions!B8 (depreciation); B6 =B3-B4-B5 (operating profit); B7 =Assumptions!B9 (interest); B8 =B6-B7 (profit). B10=100 (opening cash); B11 =B8+B5 (operating cash); B12 =-Assumptions!B10 (investing cash); B13=0 (financing cash); B14 =SUM(B11:B13) (cash movement); B15 =B10+B14 (ending cash). B17=0 (opening equipment); B18 =Assumptions!B10 (capital spending); B19 =B17+B18-B5 (ending equipment); B20 =B15+B19 (assets). B22=40 (debt); B23=60 (opening equity); B24 =B23+B8 (closing equity); B25 =B22+B24 (liabilities and equity). B26 =B20-B25 (balance check); B27 =B15-B10-B14 (cash-roll check); B28 =B8-(B3-B4-B5-B7) (profit-bridge check); B29 =B10+B17-B22-B23 (opening-balance check). This deliberately compact example has no working-capital movement, borrowing, repayment, or tax.
+
+Review live view: B3 =Scenarios!B2; B4 =Assumptions!B6; B5 =Assumptions!B7; B6 =Statements!B8; B7 =Statements!B15; B8 =Statements!B26; B9 =Statements!B27; B10 =Statements!B28; B11 =Statements!B29; B12 =IF(COUNTIF(B8:B11,"<>0")=0,"PASS","FAIL"). Label these cells Selected case, Selected revenue, Selected costs, Profit, Ending cash, Balance check, Cash-roll check, Profit-bridge check, Opening-balance check, and Check status. Below, provide rows labelled Base before, Upside before, Downside before, and Downside after. Include columns for expected revenue, observed selected revenue, selected costs, profit, ending cash, all four checks, and status. Populate each test row from the live view using Paste Values; enter expected revenue from Scenarios separately. Preserve the original and replacement B6 formulas as text in adjacent cells.
+
+Calculated comparison for the specified starter: Base: revenue 300, costs 240, profit 46, ending cash 136. Upside: revenue 345, costs 264, profit 67, ending cash 157. Downside before repair: expected revenue 240, observed revenue 300, costs 228, profit 58, ending cash 148. Downside after repair: observed revenue 240, costs 228, profit -2, ending cash 88. All four statement checks equal 0 in every one of these states.
+
+Verified course plan date: 2026-11-04

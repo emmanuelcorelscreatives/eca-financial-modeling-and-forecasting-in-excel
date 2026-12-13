@@ -1,0 +1,37 @@
+Financial Modeling and Forecasting in Excel — Lesson 13: Challenge and review: Revenue drivers
+Resource: Revenue driver trace practice sheet
+Purpose: Reproduce the small Excel challenge and preserve an expected-versus-observed record.
+
+Create an Excel workbook with sheets named Assumptions, Revenue, and Review. Format rates as percentages and prices and revenue as currency.
+
+Assumptions sheet:
+B2 Driver; C2 Q2
+B3 Volume growth; C3 10%
+B4 Price per unit; C4 50
+B5 Owner; C5 Sales planning
+B6 Unit; C6 Quarter-over-quarter rate
+B7 Basis; C7 Exercise estimate
+
+Revenue sheet:
+B2 Q1; C2 Q2
+A3 Units; B3 1200; C3 =B3*(1+Assumptions!C3)
+A4 Price per unit; B4 50; C4 =Assumptions!C4
+A5 Revenue; B5 =B3*B4; C5 =B5*(1+10%)
+A6 Volume growth; C6 =C3/B3-1
+A7 Revenue growth; C7 =C5/B5-1
+The formula in Revenue!C5 is the deliberate challenge fault. Before changing the assumption, its result matches the correctly calculated $66,000 by coincidence.
+
+Review sheet:
+A2 Check; B2 Expected; C2 Observed; D2 After fix
+A3 Input: quarterly volume growth; B3 15%
+A4 Q2 units; B4 1380
+A5 Q2 price per unit; B5 50
+A6 Q2 revenue; B6 69000
+A7 Baseline Q2 revenue; B7 66000
+A8 Q2 lift; B8 =B6-$B$7; C8 =C6-$B$7; D8 =D6-$B$7
+A9 Gap to expected; C9 =C6-$B$6; D9 =D6-$B$6
+A11 Resolution
+
+Challenge: Change only Assumptions!C3 from 10% to 15%. Before repairing Revenue!C5, enter a fixed snapshot in Review!C3:C6: 15%, 1380, 50, 66000. Check that C8 is 0 and C9 is -3000. Inspect Revenue!C5 and replace its formula with =C3*C4. Then enter live links in Review!D3:D6: =Assumptions!C3, =Revenue!C3, =Revenue!C4, =Revenue!C5. D8 should be 3000 and D9 should be 0. In Review!B11, record: Replaced embedded 10% with Q2 units × Q2 price in Revenue!C5. Temporarily set Assumptions!C3 back to 10% to test the response, then restore the documented 15% case and save.
+
+Verified course plan date: 2026-11-04

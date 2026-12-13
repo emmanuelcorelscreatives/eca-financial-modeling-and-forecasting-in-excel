@@ -1,0 +1,38 @@
+USD thousands; illustrative records				
+	December 31, 2024	December 31, 2025	January 1, 2026 submitted	January 1, 2026 validated
+Cash	20	32	32	
+Receivables	30	43	48	
+Inventory	25	30	30	
+Equipment, net	75	95	95	
+Total assets	=SUM(B3:B6)	=SUM(C3:C6)	=SUM(D3:D6)	
+Payables	25	31	31	
+Debt	40	50	50	
+Equity	85	119	119	
+Liabilities and equity	=SUM(B8:B10)	=SUM(C8:C10)	=SUM(D8:D10)	
+Balance difference	=B7-B11	=C7-C11	=D7-D11	
+				
+2025 annual statement totals (USD thousands)				
+Revenue		240		
+Cost of sales		135		
+Operating expenses		70		
+Interest expense		5		
+Tax expense		6		
+Net income		=C15-SUM(C16:C19)		
+Operating cash flow		22		
+Investing cash flow		-30		
+Financing cash flow		20		
+Cash flow change		=SUM(C21:C23)		
+Cash bridge difference		=B3+C24-C3		
+				
+Owner contributions		10		
+Equity bridge difference		=B10+C20+C27-C10		
+New borrowing		10		
+Debt bridge difference		=B9+C29-C9		
+Equipment purchases		30		
+Depreciation		10		
+Equipment bridge difference		=B6+C31-C32-C6		
+Operating cash flow difference		=C20+C32-(C4-B4)-(C5-B5)+(C8-B8)-C21		
+Receivables customer A		18		
+Receivables customer B		25		
+Receivables detail difference		=SUM(C35:C36)-C4		
+Submitted opening receivables difference			=D4-C4

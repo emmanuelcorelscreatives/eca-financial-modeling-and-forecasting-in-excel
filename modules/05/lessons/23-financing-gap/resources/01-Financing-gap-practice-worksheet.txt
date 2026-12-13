@@ -1,0 +1,31 @@
+Financial Modeling and Forecasting in Excel — Lesson 23: Financing gap
+Resource: Financing gap practice worksheet
+Purpose: A self-contained quarterly cash test. Paste the tab-separated starter grid into cell A1 of a blank Excel worksheet, then enter the demonstrated formulas.
+
+Starter grid, tab-separated; blank lines preserve Excel row positions:
+Pre-financing cash test
+USD thousands
+
+	Q1 2027	Q2 2027	Q3 2027	Q4 2027
+Opening cash	60
+Customer collections	140	120	160	180
+Operating cash payments	110	145	135	150
+Capital spending	20	25	40	10
+Committed debt draw	0	0	0	0
+Scheduled principal	10	10	10	10
+Scheduled interest	4	4	3	3
+Pre-financing closing cash
+Required closing cash	50	50	50	50
+Funding gap
+
+Peak funding gap
+
+Formulas to enter after pasting:
+B12: =B5+B6+B9-SUM(B7:B8)-SUM(B10:B11); fill across through E12.
+C5: =B12; fill across through E5. Enter and fill C5 before filling B12 across so the opening-balance chain is visible.
+B14: =MAX(0,B13-B12); fill across through E14.
+B16: =MAX(B14:E14).
+
+Check values: B12:E12 = 56, -8, -36, -29. B14:E14 = 0, 58, 86, 79. B16 = 86. All amounts are in thousands of dollars. The committed debt draw row includes only borrowing already agreed and scheduled; the funding gap is not entered there.
+
+Verified course plan date: 2026-11-04

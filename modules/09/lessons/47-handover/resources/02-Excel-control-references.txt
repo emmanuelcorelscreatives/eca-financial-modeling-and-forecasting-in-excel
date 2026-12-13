@@ -1,0 +1,11 @@
+Financial Modeling and Forecasting in Excel — Lesson 47: Handover
+Resource: Excel control references
+Purpose: Companion product documentation for the Excel controls used in the demonstration.
+
+Microsoft documents Save a Copy as a way to work in a new file without changing the original. ([support.microsoft.com](https://support.microsoft.com/en-us/office/collab-files/save-back-up-and-recover-a-file-in-microsoft-office?utm_source=openai))
+Excel's File > Account area and About Excel show product and version details. ([support.microsoft.com](https://support.microsoft.com/en-gb/office/lifecycle/lc-account/about-office-what-version-of-office-am-i-using?utm_source=openai))
+Formulas > Calculation Options includes Automatic, and the ribbon provides Calculate Now. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/change-formula-recalculation-iteration-or-precision-in-excel?utm_source=openai))
+OneDrive or SharePoint files can have Version History; restoring a version replaces the current version with the selected older one. ([support.microsoft.com](https://support.microsoft.com/en-us/onedrive/restore-a-previous-version-of-a-file-stored-in-onedrive?ad=us&rs=en-us&ui=en-us&utm_source=openai))
+Excel's Review tab includes Protect Sheet and Allow Edit Ranges for restricting accidental worksheet changes. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/restrict-changes-to-files-in-excel?utm_source=openai))
+
+Verified course plan date: 2026-11-04

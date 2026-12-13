@@ -1,0 +1,8 @@
+Test,Scenario,Cell_or_range,Original_formula_or_value,Changed_formula_or_value,Expected_result,Actual_observed_result,Environment_and_date,Restore_confirmed
+Base baseline,Base,Audit!B17 and B16,,,Pass and runway1,,,
+Scenario test,Downside,Dashboard!M12,,,"-15285; saved diagnostic unchanged",,,
+Missing check,Base,Checks!F8,,blank,Audit F12 Incomplete,,,
+Error cash,Base,'Cash Flow'!H33,,=1/0,Runway Incomplete,,,
+Zero cash,Base,'Cash Flow'!F33,,0,Flag0 not missing,,,
+Priority test,Base,Checks!F8 and M10,,blank and1,Overall Review,,,
+Final restoration,Base,Assumptions!B6,,,Base restored and all original formulas retained,,,

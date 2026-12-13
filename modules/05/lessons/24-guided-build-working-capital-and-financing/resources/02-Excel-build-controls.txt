@@ -1,0 +1,11 @@
+Financial Modeling and Forecasting in Excel — Lesson 24: Guided build: Working capital and financing
+Resource: Excel build controls
+Purpose: Give quick, sourced interface checks for entering, extending, and saving the worksheet formulas.
+
+A formula can refer to another sheet by using its sheet name, an exclamation point, and a cell reference; a sheet name containing a space is enclosed in single quotation marks. ([support.microsoft.com](https://support.microsoft.com/en-au/excel/create-or-change-a-cell-reference?utm_source=openai))
+When you copy a formula across, relative references move with it; an absolute reference remains fixed. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/switch-between-relative-absolute-and-mixed-references?frame=0&utm_source=openai))
+Select the seed formula and adjacent cells, then choose Home > Fill > Right to extend it across the selected row. ([support.microsoft.com](https://support.microsoft.com/en-gb/excel/fill-a-formula-down-into-adjacent-cells?nochrome=true&utm_source=openai))
+MAX returns the largest of its arguments, so MAX(0,target-minus-cash) does not return a negative funding need. ([support.microsoft.com](https://support.microsoft.com/en-gb/excel/functions/max-function?nochrome=true&utm_source=openai))
+Use File > Save As to name and save a new workbook. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/save-your-workbook?utm_source=openai))
+
+Verified course plan date: 2026-11-04

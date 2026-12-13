@@ -1,0 +1,10 @@
+Financial Modeling and Forecasting in Excel — Lesson 31: Challenge and review: Integrated statements
+Resource: Before-and-after review record
+Purpose: A compact record of the evidence the student should preserve when reviewing this specific exercise or adapting the method to a longer forecast.
+
+Before repair: D11 cash-flow ending cash = 140; D12 balance-sheet cash = 110; D12 formula =C12; D15 balance-sheet gap = -30; D17 cash-movement gap = -30; D18 cash-link gap = -30; E17 cash-movement gap = 30.
+Repair: change D12 only, from =C12 to =D11.
+After repair: D11 = D12 = 140; D13 = D14 = 345; populated checks in B15:E15, C17:E17, and B18:E18 are all zero.
+For a longer workbook: record the first failing period, expected and observed cash, the incorrect and replacement references, and the check results for every forecast period before and after the repair.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,164 @@
+{
+  "provenance": "NEW independently authored standalone synthetic L44, user authorized after original-source evidence reconciliation. No L43 Base imported.",
+  "openingAndShared": {
+    "5": {
+      "label": "Opening cash USD",
+      "value": 30000
+    },
+    "6": {
+      "label": "Opening AR USD",
+      "value": 25000
+    },
+    "7": {
+      "label": "Opening inventory USD",
+      "value": 24000
+    },
+    "8": {
+      "label": "Opening net PPE USD",
+      "value": 100000
+    },
+    "9": {
+      "label": "Opening AP USD",
+      "value": 18000
+    },
+    "10": {
+      "label": "Opening debt USD",
+      "value": 40000
+    },
+    "11": {
+      "label": "Opening paid-in capital USD",
+      "value": 90000
+    },
+    "12": {
+      "label": "Opening retained earnings USD",
+      "value": 31000
+    },
+    "14": {
+      "label": "COGS USD/unit",
+      "value": 52
+    },
+    "15": {
+      "label": "Monthly depreciation USD",
+      "value": 1500
+    },
+    "16": {
+      "label": "Monthly interest / opening debt",
+      "value": 0.006
+    },
+    "17": {
+      "label": "Tax rate on positive pretax income",
+      "value": 0.25
+    },
+    "18": {
+      "label": "Minimum period-end cash floor USD",
+      "value": 10000
+    }
+  },
+  "caseInputs": {
+    "5": {
+      "driver": "Volume multiplier",
+      "baseLevel": 1,
+      "downsideLevel": 0.8,
+      "firstMonth": 4,
+      "units": "Ratio \u00d7 monthly Base units"
+    },
+    "6": {
+      "driver": "Price level",
+      "baseLevel": 100,
+      "downsideLevel": 95,
+      "firstMonth": 4,
+      "units": "USD/unit; not a percentage"
+    },
+    "7": {
+      "driver": "Same-month collection fraction",
+      "baseLevel": 0.75,
+      "downsideLevel": 0.5,
+      "firstMonth": 4,
+      "units": "Fraction of current revenue"
+    },
+    "8": {
+      "driver": "Inventory / current COGS",
+      "baseLevel": 0.5,
+      "downsideLevel": 0.7,
+      "firstMonth": 4,
+      "units": "Ratio"
+    },
+    "9": {
+      "driver": "Ending AP / purchases",
+      "baseLevel": 0.4,
+      "downsideLevel": 0.2,
+      "firstMonth": 4,
+      "units": "Fraction"
+    },
+    "10": {
+      "driver": "Cash fixed opex",
+      "baseLevel": 22000,
+      "downsideLevel": 24000,
+      "firstMonth": 7,
+      "units": "USD/month; hiring increment included"
+    },
+    "11": {
+      "driver": "September capex level",
+      "baseLevel": 20000,
+      "downsideLevel": 35000,
+      "firstMonth": 9,
+      "units": "USD paid only in September"
+    }
+  },
+  "monthlyBaseUnits": [
+    900,
+    920,
+    940,
+    960,
+    980,
+    1000,
+    1020,
+    1040,
+    1060,
+    1080,
+    1100,
+    1120
+  ],
+  "monthlyDraw": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    20000,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "monthlyRepayment": [
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+  ],
+  "sharedMonthlyCapex": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    78000,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

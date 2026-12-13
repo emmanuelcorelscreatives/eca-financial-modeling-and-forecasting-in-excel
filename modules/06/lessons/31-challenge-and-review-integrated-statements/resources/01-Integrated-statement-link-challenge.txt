@@ -1,0 +1,24 @@
+Financial Modeling and Forecasting in Excel — Lesson 31: Challenge and review: Integrated statements
+Resource: Integrated statement link challenge
+Purpose: A paste-ready, three-month integrated-statement review exercise with one deliberately incorrect balance-sheet cash reference. Copy the tab-separated content into Excel starting at A1; preserve the broken version before changing D12.
+
+Integrated link review	Opening	Month 1	Month 2	Month 3
+Profit		10	30	60
+Noncash assets	200	195	205	215
+Liabilities	120	115	125	110
+Equity	180	=B5+C2	=C5+D2	=D5+E2
+Operating cash flow		=C2-(C3-B3)+(C4-B4)	=D2-(D3-C3)+(D4-C4)	=E2-(E3-D3)+(E4-D4)
+Investing cash flow		0	0	0
+Financing cash flow		0	0	0
+Cash flow movement		=SUM(C6:C8)	=SUM(D6:D8)	=SUM(E6:E8)
+Cash flow beginning cash		=B11	=C11	=D11
+Cash flow ending cash	100	=C10+C9	=D10+D9	=E10+E9
+Balance sheet cash	=B11	=C11	=C12	=E11
+Total assets	=B3+B12	=C3+C12	=D3+D12	=E3+E12
+Total liabilities and equity	=B4+B5	=C4+C5	=D4+D5	=E4+E5
+Balance sheet gap	=B13-B14	=C13-C14	=D13-D14	=E13-E14
+Balance sheet cash movement		=C12-B12	=D12-C12	=E12-D12
+Cash movement gap		=C16-C9	=D16-D9	=E16-E9
+Cash-link gap	=B12-B11	=C12-C11	=D12-D11	=E12-E11
+
+Verified course plan date: 2026-11-04

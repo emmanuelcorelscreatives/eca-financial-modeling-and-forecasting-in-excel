@@ -1,0 +1,15 @@
+Financial Modeling and Forecasting in Excel — Lesson 48: Guided build: Capstone planning decision
+Resource: Decision brief and stage-evidence record
+Purpose: Ready-to-adapt content for the workbook’s Decisions and Evidence sheets.
+
+DECISION BRIEF — fictional case; USD thousands; quarter-ends in 2026.
+Question: Can the plan maintain closing cash of at least 50 every quarter?
+Base evidence: Statements!C22:F22 = 47,71,101,137 with Inputs!B2 = Base. Minimum 47 in Q1; shortfall 3 against Inputs!C16 = 50.
+Option evidence: Scenarios!C4:D4 shifts capex from 5,5 to 2,8. With Inputs!B2 = Shift, Statements!C22:F22 = 50,71,101,137. Minimum 50, with no cushion at Q1 quarter-end.
+Integrity evidence: Inputs!B26 = 0; Checks!C3:F4 = 0 under each scenario. Record the scenario selected when checking.
+Conditional recommendation: Seek operations approval to defer 3 of Q1 equipment spending into Q2. If the timing is infeasible, address the Q1 liquidity gap before adopting the Base plan. Do not describe the timing change as additional profit.
+Decision dependencies: projected sales units, collection assumption, spending dates, and the 50 threshold. Owner of equipment-timing approval: operations. Update the recommendation if any of these change.
+
+EVIDENCE INDEX — enter a workbook range, the observed check, and its recorded scenario beside each item: 1. Purpose and opening baseline: Guide and Inputs!B17:B26. 2. Revenue: Revenue!C3:F5 and documented drivers. 3. Costs and investment: Costs!C3:F7. 4. Working capital and financing: WorkingCap!C3:F5 and Debt!B3:F5. 5. Integrated statements: Statements!C3:F27 and Checks!C3:F4. 6. Scenarios: Scenarios!B3:F4 and Inputs!B2. 7. Audit and management conclusion: Checks!C3:F8 and Decisions. 8. Decision handover: Decisions and Handover. Record actual observations when completing the workbook; do not mark an unperformed review as complete.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,115 @@
+Financial Modeling and Forecasting in Excel — Lesson 16: Margins
+Resource: Margins build worksheet
+Purpose: Provides the exact fictional source data, target layout, formulas, expected results, and reconciliation checks used in the lesson.
+
+WORKBOOK: Northstar Forecast.xlsx
+UNIT: USD
+FORECAST COLUMNS: B:G = Jan, Feb, Mar, Apr, May, Jun
+TOTAL COLUMN: H
+
+SOURCE DATA
+
+Revenue sheet
+A5 Revenue
+B5:G5 120000 | 128000 | 135000 | 142000 | 150000 | 158000
+
+Costs sheet
+A5 Materials
+B5:G5 36000 | 38400 | 40500 | 42600 | 45000 | 47400
+
+A6 Fulfillment
+B6:G6 12000 | 12800 | 13500 | 14200 | 15000 | 15800
+
+A7 Merchant fees
+B7:G7 3600 | 3840 | 4050 | 4260 | 4500 | 4740
+
+A10 Marketing
+B10:G10 14000 | 15000 | 15000 | 16000 | 16000 | 17000
+
+A11 Facilities and software
+B11:G11 9000 | 9000 | 9000 | 9000 | 9000 | 9000
+
+Headcount sheet
+A12 Payroll expense
+B12:G12 31000 | 31000 | 34000 | 34000 | 37000 | 37000
+
+MARGINS SHEET LABELS
+A5 Revenue
+A6 Materials
+A7 Fulfillment
+A8 Merchant fees
+A9 Total cost of sales
+A10 Gross profit
+A11 Gross margin
+A14 Payroll expense
+A15 Marketing
+A16 Facilities and software
+A17 Total operating expenses
+A18 Operating profit
+A21 Gross profit check
+A22 Operating profit check
+
+JANUARY FORMULAS TO COPY THROUGH JUNE
+B5 =Revenue!B5
+B6 =Costs!B5
+B7 =Costs!B6
+B8 =Costs!B7
+B9 =SUM(B6:B8)
+B10 =B5-B9
+B11 =B10/B5
+B14 =Headcount!B12
+B15 =Costs!B10
+B16 =Costs!B11
+B17 =SUM(B14:B16)
+B18 =B10-B17
+B21 =B5-B9-B10
+B22 =B10-B17-B18
+
+TOTAL FORMULAS
+H5 =SUM(B5:G5)
+H6 =SUM(B6:G6)
+H7 =SUM(B7:G7)
+H8 =SUM(B8:G8)
+H9 =SUM(B9:G9)
+H10 =H5-H9
+H11 =H10/H5
+H14 =SUM(B14:G14)
+H15 =SUM(B15:G15)
+H16 =SUM(B16:G16)
+H17 =SUM(B17:G17)
+H18 =H10-H17
+H21 =H5-H9-H10
+H22 =H10-H17-H18
+
+EXPECTED MONTHLY RESULTS
+Total cost of sales: 51600 | 55040 | 58050 | 61060 | 64500 | 67940
+Gross profit: 68400 | 72960 | 76950 | 80940 | 85500 | 90060
+Gross margin: 57.0% | 57.0% | 57.0% | 57.0% | 57.0% | 57.0%
+Total operating expenses: 54000 | 55000 | 58000 | 59000 | 62000 | 63000
+Operating profit: 14400 | 17960 | 18950 | 21940 | 23500 | 27060
+Gross profit check: 0 in every period
+Operating profit check: 0 in every period
+
+EXPECTED TOTAL RESULTS
+Revenue: 833000
+Total cost of sales: 358190
+Gross profit: 474810
+Gross margin: 57.0%
+Total operating expenses: 351000
+Operating profit: 123810
+Gross profit check: 0
+Operating profit check: 0
+
+REVIEW CHECKLIST
+1. Revenue and every cost detail row link to a source schedule.
+2. Materials, fulfillment, and merchant fees are included in cost of sales.
+3. Payroll, marketing, and facilities and software are included in operating expenses.
+4. Gross profit equals revenue less total cost of sales.
+5. Gross margin equals gross profit divided by revenue.
+6. Total gross margin equals total gross profit divided by total revenue, not a simple average of monthly margins.
+7. Operating profit equals gross profit less total operating expenses.
+8. Both checks equal zero in every month and in the Total column.
+9. Gross-margin cells use Percentage format with one decimal place.
+10. Profit rows contain formulas rather than typed result values.
+
+Verified course plan date: 2026-11-04

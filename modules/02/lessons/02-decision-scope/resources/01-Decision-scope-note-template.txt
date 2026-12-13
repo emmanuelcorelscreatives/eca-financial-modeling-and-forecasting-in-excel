@@ -1,0 +1,30 @@
+Financial Modeling and Forecasting in Excel — Lesson 2: Decision scope
+Resource: Decision-scope note template
+Purpose: Provide a short, reusable place to state a planning question and check that its reporting periods match the decision.
+
+Case: [business or project]
+Question: Can [business] take [specific action] on [date] while meeting [specific condition] in [each relevant period] from [first forecast period] through [last forecast period]?
+Decision rule: [What must be true, and in which periods?]
+Opening position: [date immediately before the forecast]
+First forecast period: [month and year]
+Last forecast period: [month and year]
+Frequency: [calendar months or another justified interval]; [number] consecutive periods
+Periods: [list every period in order]
+Proposed event: [action and effective date]
+Required outputs: [period-by-period measure]; [most decision-relevant point and its period]; [comparison with the decision rule]
+Scope boundary: [what the selected frequency or final period does not establish]
+
+Worked example
+Case: Cedar Parts (fictional)
+Question: Can Cedar Parts launch an evening fulfillment shift on February 1, 2027, while keeping forecast month-end cash at or above $100,000 in every month from November 2026 through October 2027?
+Decision rule: Check every forecast month-end, not just the final month.
+Opening position: October 31, 2026
+First forecast month: November 2026
+Last forecast month: October 2027
+Frequency: Calendar months; 12 consecutive periods
+Periods: November 2026, December 2026, January 2027, February 2027, March 2027, April 2027, May 2027, June 2027, July 2027, August 2027, September 2027, October 2027
+Proposed event: Evening fulfillment shift begins February 1, 2027
+Required outputs: Month-end cash for all 12 months; lowest month-end cash and its month; difference between that low point and the $100,000 floor
+Scope boundary: The month-end test makes no promise about cash within a month or after October 2027.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,11 @@
+Financial Modeling and Forecasting in Excel — Lesson 48: Guided build: Capstone planning decision
+Resource: Excel controls used in the demonstration
+Purpose: Quick reference for checking formulas and delivering the readable brief.
+
+Select a cell to inspect its formula in Excel’s formula bar; use the Name Box to jump to a known cell or range. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/select-specific-cells-or-ranges-in-excel?utm_source=openai))
+Use Formulas > Show Formulas when you need to inspect worksheet formulas rather than displayed results. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/show-and-print-formulas?utm_source=openai))
+Use Formulas > Trace Precedents on a selected formula cell to inspect contributing references. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/display-the-relationships-between-formulas-and-cells?utm_source=openai))
+Check Formulas > Calculation Options > Automatic before relying on results after changing the scenario selector. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/change-formula-recalculation-iteration-or-precision-in-excel?utm_source=openai))
+Inspect File > Print before distributing the brief; Excel can also save a separate PDF through File > Save As with PDF as the file type. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/get-started/print-a-worksheet-or-workbook?utm_source=openai))
+
+Verified course plan date: 2026-11-04

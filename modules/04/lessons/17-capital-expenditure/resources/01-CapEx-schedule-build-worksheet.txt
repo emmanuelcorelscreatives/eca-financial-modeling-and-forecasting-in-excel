@@ -1,0 +1,69 @@
+Financial Modeling and Forecasting in Excel — Lesson 17: Capital expenditure
+Resource: CapEx schedule build worksheet
+Purpose: Provides the fictional case inputs, formula map, sign convention, and completion checks used in the lesson.
+
+CASE RULE
+Each listed purchase is paid in full during its planned month. Project and monthly planning values are positive. The investing cash flow output is negative. Deposits, installment payments, depreciation, tax effects, disposals, and asset-balance movements are excluded from this simplified schedule.
+
+INPUT TABLE
+Asset / project	Owner	Rationale	Source	Planned month	Quantity	Unit cost
+Warehouse racking	Operations	Increase storage capacity	Approved equipment plan	3/1/2027	1	48000
+Packing line upgrade	Operations	Support forecast throughput	Approved equipment plan	6/1/2027	1	85000
+Laptops for planned hires	IT	Equip six planned hires	Headcount plan	9/1/2027	6	1500
+
+WORKSHEET MAP
+A5: Asset / project
+B5: Owner
+C5: Rationale
+D5: Source
+E5: Planned month
+F5: Quantity
+G5: Unit cost
+H5: Planned cost
+I4:T4: Monthly date headers from 1/1/2027 through 12/1/2027, displayed as mmm-yy
+A10: Total planned CapEx
+A12: Schedule check
+A14: Investing cash flow output
+
+FORMULAS
+H6: =F6*G6
+Copy H6 through H8.
+
+I6: =IF(I$4=$E6,$H6,0)
+Copy I6 across through T6, then fill the completed row down through row 8.
+
+H10: =SUM(H6:H8)
+Expected result: 142000
+
+I10: =SUM(I6:I8)
+Copy I10 across through T10.
+Expected nonzero monthly totals:
+Mar-27: 48000
+Jun-27: 85000
+Sep-27: 9000
+
+H12: =H10-SUM(I10:T10)
+Expected result: 0
+
+H14: =-H10
+Expected result: -142000
+
+I14: =-I10
+Copy I14 across through T14.
+Expected nonzero investing cash flow outputs:
+Mar-27: -48000
+Jun-27: -85000
+Sep-27: -9000
+
+COMPLETION CHECK
+1. Every project has an owner, rationale, source, planned month, quantity, and unit cost.
+2. Planned cost is calculated rather than entered manually.
+3. Planned months are real Excel dates.
+4. Each project appears in its intended monthly column.
+5. Total planned CapEx equals 142000.
+6. Schedule check equals 0.
+7. Investing cash flow output equals -142000.
+8. The three purchases do not also appear in the operating expense schedule.
+9. Changing a planned month moves the monthly amount without changing the project cost or full-year total.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,11 @@
+Financial Modeling and Forecasting in Excel — Lesson 7: Challenge and review: Model purpose and architecture
+Resource: stage-1-practice-and-evidence
+Purpose: Exact cell map for reproducing the altered baseline and retaining its review evidence.
+
+Practice workbook, as found. Use a copy. On the Historical Inputs sheet, A1: Opening balances — 31 Dec 2025; A2: USD thousands. A3 Cash, B3 120; A4 Receivables, B4 80; A5 Inventory, B5 110; A6 Total assets, B6 =SUM(B3:B5); A8 Payables, B8 70; A9 Debt, B9 90; A10 Equity, B10 140; A11 Total liabilities and equity, B11 =SUM(B8:B10). C3, C4, C8, C9, and C10 contain Opening statement, 31 Dec 2025; C5 is initially blank. On the Checks sheet, A3 is Opening-balance check and B3 is ='Historical Inputs'!B6-'Historical Inputs'!B11. Before repair, B6 displays 310, B11 displays 300, and Checks!B3 displays 10.
+
+After comparing against historical-opening-source.txt, correct Historical Inputs!B5 to 100 and enter Opening statement, 31 Dec 2025 in Historical Inputs!C5. Confirm that Historical Inputs!B6 displays 300, Historical Inputs!B11 displays 300, and Checks!B3 displays 0.
+
+Record the review on Checks: A5 Stage 1 evidence; A6 Changed input, B6 Historical Inputs!B5; A7 As found, B7 110; A8 Source value, B8 100; A9 Before check, B9 10; A10 After check, B10 0; A11 Reason, B11 Inventory opening balance miskeyed; restored from opening statement; A12 Source, B12 Opening statement, 31 Dec 2025. The evidence entries are a snapshot, not links replacing the live check.
+
+Verified course plan date: 2026-11-04

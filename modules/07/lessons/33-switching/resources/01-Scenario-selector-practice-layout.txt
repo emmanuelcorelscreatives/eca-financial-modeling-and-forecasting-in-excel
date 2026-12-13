@@ -1,0 +1,7 @@
+Financial Modeling and Forecasting in Excel — Lesson 33: Switching
+Resource: Scenario-selector practice layout
+Purpose: Provide a self-contained example of the source assumptions, selector, selected values, and forecast-input links demonstrated in the lesson.
+
+In Excel for Microsoft 365, create sheets named Assumptions and Forecast. On Assumptions enter E3: Active scenario; F3: Base; B4: Base; C4: Upside; D4: Downside; A6: Driver; E6: Selected. Enter A7: Revenue growth; B7: 5%; C7: 9%; D7: -3%. Enter A8: Collection days; B8: 45; C8: 35; D8: 65. Enter A9: Cost inflation; B9: 4%; C9: 3%; D9: 7%. Set F3 Data Validation to List with Source =$B$4:$D$4, In-cell dropdown on, and Error Alert style Stop. Enter in F7: =XLOOKUP($F$3,$B$4:$D$4,B7:D7,"Check selection",0). Copy F7 through F9. Format F7 and F9 as percentages and F8 as a number. On Forecast enter B7: Revenue growth; C7: =Assumptions!$F$7. Enter B8: Collection days; C8: =Assumptions!$F$8. Enter B9: Cost inflation; C9: =Assumptions!$F$9. Check each choice in F3: Base selects 5%, 45, 4%; Upside selects 9%, 35, 3%; Downside selects -3%, 65, 7%. Verify that the formulas in F7:F9 and Forecast!C7:C9 do not change when you change F3. These numbers are illustrative practice assumptions.
+
+Verified course plan date: 2026-11-04

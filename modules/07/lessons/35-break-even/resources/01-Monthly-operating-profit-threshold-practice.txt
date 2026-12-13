@@ -1,0 +1,30 @@
+Financial Modeling and Forecasting in Excel — Lesson 35: Break-even
+Resource: Monthly operating-profit threshold practice
+Purpose: Recreate the lesson's illustrative calculation and verify the whole-unit threshold.
+
+Enter these labels and values in Excel:
+A1 Monthly operating goal | B1 12000
+A2 Unit price | B2 120
+A3 Variable cost per unit | B3 72
+A4 Fixed monthly operating cost | B4 24000
+A5 Planned monthly units | B5 600
+A7 Forecast revenue | B7 =B5*B2
+A8 Forecast variable cost | B8 =B5*B3
+A9 Forecast operating profit | B9 =B7-B8-B4
+A10 Gap to goal | B10 =B9-B1
+A12 Contribution per unit | B12 =B2-B3
+A13 Required units, unrounded | B13 =(B1+B4)/B12
+A14 Required whole units | B14 =ROUNDUP(B13,0)
+A15 Additional units versus plan | B15 =B14-B5
+A16 Profit at required units | B16 =B14*B12-B4
+A17 Profit one unit below | B17 =(B14-1)*B12-B4
+Expected calculated values: B9 4800; B10 -7200; B12 48; B13 750; B14 750; B15 150; B16 12000; B17 11952.
+Optional separate Goal Seek test:
+D1 Test units | E1 600
+D2 Test revenue | E2 =E1*B2
+D3 Test variable cost | E3 =E1*B3
+D4 Test operating profit | E4 =E2-E3-B4
+In desktop Excel, use Data > What-If Analysis > Goal Seek. Set cell: E4. To value: 12000. By changing cell: E1. Check the resulting E4 against the goal; Goal Seek may display an approximate numerical solution. Keep B5 unchanged.
+Interpretation: The calculation holds unit price, variable cost per unit, and fixed monthly cost constant. It identifies the minimum whole-unit condition for the monthly operating-profit goal under those assumptions; it does not establish achievable demand or capacity.
+
+Verified course plan date: 2026-11-04

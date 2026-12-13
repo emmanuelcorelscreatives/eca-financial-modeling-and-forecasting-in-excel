@@ -1,0 +1,20 @@
+Financial Modeling and Forecasting in Excel — Lesson 5: Assumption discipline
+Resource: Material Assumption Review Checklist
+Purpose: Checks whether each material assumption has enough documentation to be understood and reviewed.
+
+For each material assumption:
+1. Give the assumption a stable, unique ID.
+2. Use one row for one independently changeable assumption.
+3. Enter the case value or method explicitly.
+4. State the unit, such as %, USD, Months, Days, Units, or Method.
+5. Record a retrievable source, including a document section, approval date, meeting date, or clean public address where relevant.
+6. Name the accountable owner role.
+7. Explain why the assumption is appropriate and how it should be interpreted.
+8. State important exclusions in the rationale.
+9. Flag simplified accounting or tax treatments explicitly.
+10. Record the last-updated date.
+11. Apply the workbook's editable-hardcode convention to model-driving input cells.
+12. Keep calculated and linked cells visually distinct from editable hardcodes.
+13. When a value changes, update its source, rationale, owner, and date as needed.
+
+Verified course plan date: 2026-11-04

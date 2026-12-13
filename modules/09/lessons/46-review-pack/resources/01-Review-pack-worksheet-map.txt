@@ -1,0 +1,14 @@
+Financial Modeling and Forecasting in Excel — Lesson 46: Review pack
+Resource: Review pack worksheet map
+Purpose: A compact layout and completion check for the review worksheet.
+
+Create a sheet named Review Pack in the existing case workbook.
+A2:B4 — Decision question; forecast horizon; planning goal. Copy these from the agreed model scope.
+A6:B6 — Proposed decision. Write this after completing the evidence.
+A9:G13 — Comparison. Columns: Case | Material changes | Minimum cash or other stated decision measure | Financing need | Goal met? | Checks | Evidence. Rows: Base; Downside; Preferred response; Alternative. State the measure’s definition and unit. Record the relevant scenario, source sheet and cell, and period. If one scenario selector drives the workbook, capture each checked run separately as values; do not link every row to the same changing output.
+A17:D21 — Material drivers. Columns: Driver | Base assumption | Downside or response assumption | Source and rationale. Include only assumptions that explain the decision comparison, with their units.
+A24:D28 — Validation. Columns: Check | Result | Periods covered | Source. Report the actual outcomes of relevant existing checks.
+A30:D33 — Decision limits. For each material limitation, say which conclusion it could affect.
+Before sharing: verify the two decision-critical cash figures against their source scenario, period, cell, and unit; inspect their related checks; compare the recommendation with the meaningful alternative; preview the print area for readability.
+
+Verified course plan date: 2026-11-04

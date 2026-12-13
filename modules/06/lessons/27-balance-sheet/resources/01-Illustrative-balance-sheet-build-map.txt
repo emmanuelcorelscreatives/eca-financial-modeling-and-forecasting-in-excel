@@ -1,0 +1,19 @@
+Financial Modeling and Forecasting in Excel — Lesson 27: Balance sheet
+Resource: Illustrative balance-sheet build map
+Purpose: A cell-by-cell companion for repeating the balance-sheet links and checking the illustrative results.
+
+Use one consistent monetary unit throughout. This is an illustrative case; retain the formulas and outputs already built on your own income statement and schedules.
+
+Historical source cells, 2026 actual: B5 cash 120; B6 receivables 80; B7 inventory 60; B8 net fixed assets 300; B10 payables 70; B11 debt 190; B12 equity 300. B14: =SUM(B5:B8)-SUM(B10:B12), result 0.
+
+Schedules source cells, with 2027 in C and 2028 in D: row 5 ending receivables 90, 104; row 6 ending inventory 68, 75; row 7 ending payables 78, 85; row 8 capital spending 50, 40; row 9 depreciation 25, 30; row 10 borrowing 20, 0; row 11 debt repayments 30, 25; row 12 dividends 20, 25. Existing Income Statement net income outputs: C20 72 and D20 86. Those outputs are links to the preceding income-statement work, not new balance-sheet inputs.
+
+Balance Sheet row layout: 5 cash; 6 receivables; 7 inventory; 8 net fixed assets; 9 total assets; 11 payables; 12 debt; 13 total liabilities; 15 equity; 16 total liabilities and equity; 18 balance check.
+
+Opening column B formulas: B5 =Historical!B5; B6 =Historical!B6; B7 =Historical!B7; B8 =Historical!B8; B9 =SUM(B5:B8); B11 =Historical!B10; B12 =Historical!B11; B13 =SUM(B11:B12); B15 =Historical!B12; B16 =SUM(B13,B15); B18 =B9-B16. Expected opening results: total assets 560; total liabilities 260; total liabilities and equity 560; check 0.
+
+2027 column C formulas: leave C5 empty; C6 =Schedules!C5; C7 =Schedules!C6; C8 =B8+Schedules!C8-Schedules!C9; C9 =IF(ISNUMBER(C5),SUM(C5:C8),"Pending cash"); C11 =Schedules!C7; C12 =B12+Schedules!C10-Schedules!C11; C13 =SUM(C11:C12); C15 =B15+'Income Statement'!C20-Schedules!C12; C16 =SUM(C13,C15); C18 =IF(ISNUMBER(C5),C9-C16,"Pending cash"). Expected results: receivables 90; inventory 68; net fixed assets 325; payables 78; debt 180; liabilities 258; equity 352; liabilities and equity 610. Total assets and check read Pending cash.
+
+2028 column D: leave D5 empty. Copy C6:C8 to D6:D8, C11:C12 to D11:D12, and C15 to D15. Copy the formulas in C9, C13, C16, and C18 into the matching D cells. Expected results: receivables 104; inventory 75; net fixed assets 335; payables 85; debt 155; liabilities 240; equity 413; liabilities and equity 653. Total assets and check read Pending cash. Once forecast cash is independently calculated and linked in a subsequent lesson, each balance check tests total assets minus total liabilities and equity.
+
+Verified course plan date: 2026-11-04

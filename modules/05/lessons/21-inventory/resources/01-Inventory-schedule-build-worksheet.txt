@@ -1,0 +1,59 @@
+Financial Modeling and Forecasting in Excel — Lesson 21: Inventory
+Resource: Inventory schedule build worksheet
+Purpose: Provides the case inputs, exact Excel formulas, expected outputs, and completion checks for rebuilding the demonstrated inventory schedule.
+
+CASE INPUTS
+Assumptions!B12 | Forecast unit cost | 12.00 dollars per unit
+Assumptions!B13 | Ending stock policy | 25% of next month's forecast unit sales
+Assumptions!B14 | Opening inventory | 300 units
+Revenue!B18:H18 | Forecast units sold | 1000, 1200, 1500, 1300, 1600, 1800, 2000
+
+INVENTORY SHEET LAYOUT
+B4:H4 | Jan, Feb, Mar, Apr, May, Jun, Jul look-ahead
+A6 | Forecast units sold
+A7 | Ending stock policy
+A9 | Beginning inventory units
+A10 | Target ending inventory units
+A11 | Required purchases units
+A12 | Calculated ending inventory units
+A13 | Roll-forward check units
+A16 | Forecast unit cost
+A17 | Purchase value
+A18 | Ending inventory value
+
+FORMULAS
+Inventory!B6 | =Revenue!B18 | Fill through H6
+Inventory!B7 | =Assumptions!$B$13 | Fill through G7
+Inventory!B9 | =Assumptions!$B$14
+Inventory!C9 | =B12 | Fill through G9
+Inventory!B10 | =C6*B7 | Fill through G10
+Inventory!B11 | =B6+B10-B9 | Fill through G11
+Inventory!B12 | =B9+B11-B6 | Fill through G12
+Inventory!B13 | =B12-B10 | Fill through G13
+Inventory!B16 | =Assumptions!$B$12 | Fill through G16
+Inventory!B17 | =B11*B16 | Fill through G17
+Inventory!B18 | =B12*B16 | Fill through G18
+Payables!B8 | =Inventory!B17 | Fill through G8
+
+EXPECTED OUTPUTS: JAN TO JUN
+Beginning inventory units | 300, 300, 375, 325, 400, 450
+Forecast units sold | 1000, 1200, 1500, 1300, 1600, 1800
+Target ending inventory units | 300, 375, 325, 400, 450, 500
+Required purchases units | 1000, 1275, 1450, 1375, 1650, 1850
+Calculated ending inventory units | 300, 375, 325, 400, 450, 500
+Roll-forward check units | 0, 0, 0, 0, 0, 0
+Forecast unit cost | 12.00, 12.00, 12.00, 12.00, 12.00, 12.00
+Purchase value | 12000, 15300, 17400, 16500, 19800, 22200
+Ending inventory value | 3600, 4500, 3900, 4800, 5400, 6000
+
+COMPLETION CHECKS
+1. January beginning inventory links to the reconciled opening balance.
+2. Every later beginning balance links to the preceding month's calculated ending inventory.
+3. Each target ending balance uses the following month's sales forecast.
+4. June's target uses the July look-ahead sales value.
+5. Required purchases equal forecast sales plus target ending inventory minus beginning inventory.
+6. Every roll-forward check equals zero.
+7. Purchase values, rather than supplier cash payments, feed the existing payables schedule.
+8. Quantity rows contain units, and value rows contain dollars.
+
+Verified course plan date: 2026-11-04

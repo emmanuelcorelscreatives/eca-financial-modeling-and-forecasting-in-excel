@@ -1,0 +1,22 @@
+Financial Modeling and Forecasting in Excel — Lesson 32: Scenario design
+Resource: Illustrative scenario assumption log
+Purpose: Paste the tab-separated example into cell A1 of a worksheet named Scenario_Assumptions, then replace illustrative inputs with documented assumptions for your own case.
+
+Scenario	Driver	Value	Unit	Period	Source	Owner	Rationale
+Base	Units-sold growth	6%	Annual change in units	First forecast year	Illustrative planning input	Case planning	Moderate demand growth in the planning reference.
+Base	Average selling price per unit	50	Dollars per unit	First forecast year	Illustrative planning input	Case planning	Planned average selling price.
+Base	Purchase cost per unit	32	Dollars per unit	First forecast year	Illustrative planning input	Case planning	Planned average purchase cost.
+Base	Customer collection days	35	Days	First forecast year	Illustrative planning input	Case planning	Existing customer-payment terms continue.
+Base	Supplier payment days	30	Days	First forecast year	Illustrative planning input	Case planning	Existing supplier-payment terms continue.
+Upside	Units-sold growth	12%	Annual change in units	First forecast year	Illustrative planning input	Case planning	Larger wholesale accounts lift total unit demand.
+Upside	Average selling price per unit	48	Dollars per unit	First forecast year	Illustrative planning input	Case planning	Larger accounts receive a price concession.
+Upside	Purchase cost per unit	31	Dollars per unit	First forecast year	Illustrative planning input	Case planning	Higher order volume improves expected buying cost.
+Upside	Customer collection days	45	Days	First forecast year	Illustrative planning input	Case planning	Larger accounts receive longer customer terms.
+Upside	Supplier payment days	30	Days	First forecast year	Illustrative planning input	Case planning	Supplier terms remain unchanged.
+Downside	Units-sold growth	-4%	Annual change in units	First forecast year	Illustrative planning input	Case planning	Weaker demand reduces units sold.
+Downside	Average selling price per unit	49	Dollars per unit	First forecast year	Illustrative planning input	Case planning	Competitive pressure lowers average selling price.
+Downside	Purchase cost per unit	34	Dollars per unit	First forecast year	Illustrative planning input	Case planning	Lower buying volume weakens expected purchasing terms.
+Downside	Customer collection days	50	Days	First forecast year	Illustrative planning input	Case planning	Customers take longer to pay.
+Downside	Supplier payment days	21	Days	First forecast year	Illustrative planning input	Case planning	Suppliers allow less time for payment.
+
+Verified course plan date: 2026-11-04

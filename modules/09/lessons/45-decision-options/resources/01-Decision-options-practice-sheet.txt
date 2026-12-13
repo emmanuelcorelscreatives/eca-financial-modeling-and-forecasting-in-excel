@@ -1,0 +1,28 @@
+Financial Modeling and Forecasting in Excel — Lesson 45: Decision options
+Resource: Decision options practice sheet
+Purpose: Recreate the fictional three-month comparison and check the cash-gap calculations.
+
+Create a worksheet named Options. Enter the following cell contents; amounts are dollars and the example is illustrative.
+A1 Cash floor | B1 20000
+A3 Month | B3 January | C3 February | D3 March
+A4 Downside pre-financing cash | B4 22000 | C4 -18000 | D4 -8000
+A6 Earlier collections: change in closing cash | B6 0 | C6 25000 | D6 0
+A7 Collections option cash | B7 =B4+B6 | C7 =C4+C6 | D7 =D4+D6
+A9 Capex deferral: change in closing cash | B9 0 | C9 30000 | D9 30000
+A10 Deferral option cash | B10 =B4+B9 | C10 =C4+C9 | D10 =D4+D9
+A12 Contractor reduction: change in closing cash | B12 12000 | C12 24000 | D12 36000
+A13 Contractor option cash | B13 =B4+B12 | C13 =C4+C12 | D13 =D4+D12
+A15 Downside minimum | B15 =MIN(B4:D4)
+A16 Collections minimum | B16 =MIN(B7:D7)
+A17 Deferral minimum | B17 =MIN(B10:D10)
+A18 Contractor minimum | B18 =MIN(B13:D13)
+A20 Downside gap | B20 =MAX(0,$B$1-B15)
+A21 Collections gap | B21 =MAX(0,$B$1-B16)
+A22 Deferral gap | B22 =MAX(0,$B$1-B17)
+A23 Contractor gap | B23 =MAX(0,$B$1-B18)
+A26 Deferral bridge funding | B26 8000
+A27 Feb cash after funding | B27 =C10+B26
+A28 Mar cash after funding | B28 =D10+B26
+Expected checks: B15:B18 = -18000, -8000, 12000, 6000. B20:B23 = 38000, 28000, 8000, 14000. B27:B28 = 20000, 30000. The option-change rows show cumulative effects on closing cash, not each month's incremental receipts or payments. Earlier collections shift receipts from March to February; deferred equipment spending returns in April; contractor savings assume twelve thousand dollars less paid in each month. The bridge example assumes funding by February and no financing costs or repayment through March.
+
+Verified course plan date: 2026-11-04

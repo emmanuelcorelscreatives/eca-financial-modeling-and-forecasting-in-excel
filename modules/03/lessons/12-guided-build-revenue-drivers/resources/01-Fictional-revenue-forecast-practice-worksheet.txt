@@ -1,0 +1,20 @@
+Financial Modeling and Forecasting in Excel — Lesson 12: Guided build: Revenue drivers
+Resource: Fictional revenue-forecast practice worksheet
+Purpose: Provides the exact starting drivers, Revenue sheet positions, and formulas used in the Excel demonstration.
+
+Create two worksheets named Drivers and Revenue. All amounts are fictional and in US dollars. Use B4:I4 on both sheets for 2025 Q1, 2025 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q2, 2026 Q3, 2026 Q4. On Revenue, J4 is 2025 total and K4 is 2026 total.
+
+Drivers sheet, columns B:I:
+Row 5, retained delivered units: blank, blank, blank, blank, 760, 840, 950, 1250.
+Row 6, new delivered units: blank, blank, blank, blank, 90, 110, 150, 200.
+Row 7, total delivered units: 800, 900, 1000, 1300; in F7 enter =SUM(F5:F6) and fill through I7 to obtain 850, 950, 1100, 1450.
+Row 8, net realized price per delivered unit: 50, 50, 52, 52, 53, 53, 54, 54.
+Row 9, reconciled historical recognized revenue: 40000, 45000, 52000, 67600; leave F9:I9 blank.
+
+Revenue sheet, column A labels: A5 Delivered units; A6 Net realized price per unit ($); A7 Recognized revenue ($); A8 Revenue less units times price ($); A9 Revenue growth vs prior-year quarter; A10 Delivered-unit growth vs prior-year quarter; A11 Price change vs prior-year quarter; A12 Quarter share of annual revenue.
+Enter =Drivers!B7 in Revenue B5 and fill right through I5. Enter =Drivers!B8 in B6 and fill right through I6. Enter =Drivers!B9 in B7 and fill only through E7. Enter =F5*F6 in F7 and fill through I7. Enter =B7-B5*B6 in B8 and fill through I8.
+Annual columns: J5 =SUM(B5:E5); K5 =SUM(F5:I5); J7 =SUM(B7:E7); K7 =SUM(F7:I7); J8 =SUM(B8:E8); K8 =SUM(F8:I8); J6 =J7/J5; K6 =K7/K5.
+Comparisons: F9 =F7/B7-1; F10 =F5/B5-1; F11 =F6/B6-1. Fill each of these across through column I. K9 =K7/J7-1; K10 =K5/J5-1; K11 =K6/J6-1. Leave historical growth cells B9:E11 blank. Quarter shares: B12 =B7/$J$7, filled through E12; F12 =F7/$K$7, filled through I12. Format growth and shares as percentages to one decimal place.
+Expected practice-case values: historical annual units 4000 and revenue $204600; forecast annual units 4350 and revenue $233100; forecast quarterly revenue $45050, $50350, $59400, $78300; all quarterly revenue arithmetic checks zero. Forecast annual revenue growth is approximately 13.9%. Historical Q4 revenue share is approximately 33.0%; forecast Q4 share is approximately 33.6%.
+
+Verified course plan date: 2026-11-04

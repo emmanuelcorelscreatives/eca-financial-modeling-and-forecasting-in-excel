@@ -1,0 +1,11 @@
+Financial Modeling and Forecasting in Excel — Lesson 5: Assumption discipline
+Resource: Assumption Log Starter Data
+Purpose: Provides the exact fictional assumption records used in the demonstration for pasting into the Inputs sheet.
+
+Assumption ID	Assumption	Case Value	Unit	Source	Owner	Rationale	Simplification?	Last Updated
+A-001	Corporate income tax rate	25%	%	Fictional case brief — Planning simplifications	Controller	Use one blended planning rate; exclude deferred tax and jurisdiction splits.	Yes	2026-11-04
+A-002	Depreciation method	Straight-line	Method	Fictional case brief — Accounting policy	Controller	Use the simplified case policy; exclude tax depreciation differences.	Yes	2026-11-04
+A-003	Minimum cash reserve	300000	USD	Board planning target — revised 2026-11-04	Finance Director	Reflect the liquidity floor approved for the planning review.	No	2026-11-04
+A-004	Forecast reporting horizon	24	Months	Planning scope memo — approved 2026-11-01	Finance Director	Keep all forecast outputs on one consistent decision window.	No	2026-11-04
+
+Verified course plan date: 2026-11-04

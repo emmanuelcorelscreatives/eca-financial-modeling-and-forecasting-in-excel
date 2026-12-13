@@ -1,0 +1,12 @@
+Financial Modeling and Forecasting in Excel — Lesson 29: Circularity
+Resource: Circularity practice workbook map
+Purpose: Recreate the three-sheet example and retain its documented interest-timing convention.
+
+Use one annual forecast column, C, and the same monetary unit for every amount.
+Income: B2 Profit before interest and tax; C2 12. B3 Annual interest rate; C3 10%. B4 Interest expense; first test C4 =C3*Debt!C7, then replace it with C4 =C3*Debt!C4. B5 Profit before tax; C5 =C2-C4.
+CashFlow: B2 Opening cash; C2 10. B3 Other cash movement before interest and borrowing; C3 -8. B4 Cash before interest and borrowing; C4 =SUM(C2:C3). B5 Cash after interest, before borrowing; C5 =C4-Income!C4. B6 Year-end cash; C6 =C5+Debt!C6.
+Debt: B4 Opening debt; C4 40. B5 Minimum year-end cash; C5 5. B6 New borrowing; C6 =MAX(0,C5-CashFlow!C5). B7 Closing debt; C7 =C4+C6.
+Assumptions: B2 Interest and borrowing timing; C2 Annual interest = 10% × opening debt; interest paid during year. New borrowing drawn at year-end to reach minimum year-end cash of 5; no repayment. New borrowing accrues interest from next year.
+With the corrected interest formula, the example yields interest 4, profit before tax 8, cash before borrowing -2, new borrowing 7, closing debt 47, and year-end cash 5. To inspect an Excel circular reference, use Formulas > Error Checking > Circular References; Trace Precedents can help follow formula links across the workbook. ([support.microsoft.com](https://support.microsoft.com/en-gb/excel/remove-or-allow-a-circular-reference-in-excel?nochrome=true&utm_source=openai)) Excel's iterative-calculation setting is under File > Options > Formulas on Windows desktop. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/change-formula-recalculation-iteration-or-precision-in-excel?utm_source=openai))
+
+Verified course plan date: 2026-11-04

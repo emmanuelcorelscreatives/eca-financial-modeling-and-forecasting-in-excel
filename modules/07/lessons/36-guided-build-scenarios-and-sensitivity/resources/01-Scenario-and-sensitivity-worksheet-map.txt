@@ -1,0 +1,59 @@
+Financial Modeling and Forecasting in Excel — Lesson 36: Guided build: Scenarios and sensitivity
+Resource: Scenario and sensitivity worksheet map
+Purpose: Cell-by-cell companion for adding the lesson’s views to an already reconciled two-year Excel forecast.
+
+Illustrative workbook: Case_Model_Scenarios.xlsx. Forecast years: 2027 in column C and 2028 in column D. Existing model links: Assumptions!C6:D9 feed the integrated schedules; IS!D18 is 2028 operating profit; CF!C25:D25 are forecast closing cash; Checks!C30:D30 are balance-sheet differences; Checks!C32:D32 are cash reconciliation differences. Adapt these references to your own reconciled workbook before entering formulas.
+
+Cases sheet:
+A5:F5: 1 | Base | 10% | 3% | 4% | 3%
+A6:F6: 2 | Upside | 15% | 5% | 4% | 4%
+A7:F7: 3 | Downside | 0% | 1% | 6% | 3%
+Columns C:F are annual volume, price, unit-cost, and fixed-expense growth, respectively. Each rate applies in both forecast years in this example.
+
+Control sheet:
+B3: enter 1; Data > Data Validation > List; Source: 1,2,3.
+B4: =INDEX(Cases!$B$5:$B$7,MATCH(B3,Cases!$A$5:$A$7,0))
+B6: enter 0%; label Extra volume growth. Keep B6 at zero for the unadjusted scenario comparison.
+
+Assumptions sheet, enter each C-column formula and copy it into the corresponding D-column cell:
+C6: =INDEX(Cases!$C$5:$C$7,MATCH(Control!$B$3,Cases!$A$5:$A$7,0))+Control!$B$6
+C7: =INDEX(Cases!$D$5:$D$7,MATCH(Control!$B$3,Cases!$A$5:$A$7,0))
+C8: =INDEX(Cases!$E$5:$E$7,MATCH(Control!$B$3,Cases!$A$5:$A$7,0))
+C9: =INDEX(Cases!$F$5:$F$7,MATCH(Control!$B$3,Cases!$A$5:$A$7,0))
+Do not replace existing schedule or statement formulas with scenario hardcodes.
+
+Visible checks on Control:
+K5: =Checks!C30
+K6: =Checks!D30
+K7: =Checks!C32
+K8: =Checks!D32
+Label J5:J8 by check type and forecast year.
+
+Scenario comparison on Control:
+D12:D14: 1, 2, 3.
+E11: =IS!D18
+F11: =MIN(CF!C25:D25)
+G11: =MAX(ABS(Checks!C30),ABS(Checks!D30))
+H11: =MAX(ABS(Checks!C32),ABS(Checks!D32))
+Select D11:H14 > Data > What-If Analysis > Data Table. Leave Row input cell blank; set Column input cell to Control!$B$3. Outputs fill E12:H14 after Excel calculates. Label the measures and format money consistently.
+
+Sensitivity on Control:
+E17: =B4
+D19:D23: -10%, -5%, 0%, 5%, 10%.
+E18: =MIN(CF!C25:D25)
+F18: =IS!D18
+G18: =MAX(ABS(Checks!C30),ABS(Checks!D30),ABS(Checks!C32),ABS(Checks!D32))
+Select D18:G23 > Data > What-If Analysis > Data Table. Leave Row input cell blank; set Column input cell to Control!$B$6. The sensitivity is conditional on the scenario selected in B3.
+
+Existing break-even result displayed on Control:
+For this example, BreakEven!B3 identifies Base as the case used for the prior result, BreakEven!B4 holds the previously stated minimum-cash goal, and BreakEven!B9 holds the previously calculated extra volume-growth shift needed to meet that goal. Preserve the prior sheet’s actual result; do not invent a threshold.
+E27: =BreakEven!B3
+E28: =BreakEven!B4
+E29: =BreakEven!B9
+E30: =B4
+E31: =IF(E27=E30,"Yes","No")
+Label D27:D31 accordingly. A No means the displayed break-even threshold belongs to a different case.
+
+Save state: Control!B3 = 1, Control!B4 = Base, Control!B6 = 0%. Keep K5:K8 and the check columns in both data tables visible. Compare like-for-like outputs in the Base scenario row and zero-shift sensitivity row; assess check differences against the workbook’s established tolerance. Use Formulas > Calculation Options > Automatic if tables are not updating.
+
+Verified course plan date: 2026-11-04

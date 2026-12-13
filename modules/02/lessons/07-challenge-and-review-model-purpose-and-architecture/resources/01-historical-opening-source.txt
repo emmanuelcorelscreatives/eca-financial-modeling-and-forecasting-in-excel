@@ -1,0 +1,19 @@
+Financial Modeling and Forecasting in Excel — Lesson 7: Challenge and review: Model purpose and architecture
+Resource: historical-opening-source.txt
+Purpose: Independent fictional opening statement for the practice review.
+
+PRACTICE CASE — OPENING STATEMENT
+Date: 31 Dec 2025
+Unit: USD thousands
+Cash 120
+Receivables 80
+Inventory 100
+Total assets 300
+Payables 70
+Debt 90
+Equity 140
+Total liabilities and equity 300
+
+This statement is the reference for the practice case. Keep it separate from the workbook being checked.
+
+Verified course plan date: 2026-11-04

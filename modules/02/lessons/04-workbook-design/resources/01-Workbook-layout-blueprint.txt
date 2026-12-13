@@ -1,0 +1,34 @@
+Financial Modeling and Forecasting in Excel — Lesson 4: Workbook design
+Resource: Workbook layout blueprint
+Purpose: A cell-by-cell reference for creating the blank workbook structure without introducing case figures or forecast formulas.
+
+Save as: Planning_Model_Layout.xlsx
+Tab order: Guide | History | Inputs | Revenue | Costs | Capex | WorkingCapital | Debt | Statements | Outputs | Checks
+
+Guide
+B2 Workbook map
+B4 Sheet | C4 Purpose | D4 Receives from
+B5:B15 Guide, History, Inputs, Revenue, Costs, Capex, WorkingCapital, Debt, Statements, Outputs, Checks
+C5:C15 Brief purpose of each sheet; D5:D15 broad upstream sheets, where applicable.
+B17 Workbook configuration
+B18 File format | C18 Excel Workbook (.xlsx)
+B19 Calculation mode | C19 Automatic
+B20 Excel version tested | C20 Enter the product, version, and build actually observed when the file is tried.
+B21 Optional features | C21 None
+
+History: B2 Reconciled history; B4 Line item; C4 Last actual; B5:B12 Revenue, Operating costs, Cash, Receivables, Inventory, Payables, Debt, Equity. Historical values remain blank until transferred from the reconciled baseline.
+Inputs: B2 Forecast inputs; B4 Driver; C4 Value; D4 Applies to; B5:B10 Sales volume, Selling price, Collection timing, Payment timing, Hiring timing, Borrowing plan. Entry cells remain blank.
+
+Working-sheet column pattern: B4 Line item; C4 Last actual; D4 Forecast date 1; E4 Forecast date 2. Replace temporary forecast-date headings with the dates chosen for the case and extend across its full horizon.
+Revenue: B2 Revenue schedule; B5:B7 Volume, Price, Revenue.
+Costs: B2 Costs schedule; B5:B8 Direct costs, Staff costs, Other operating costs, Operating profit.
+Capex: B2 Capital spending schedule; B5 Planned spending.
+WorkingCapital: B2 Working capital schedule; B5:B7 Receivables, Inventory, Payables.
+Debt: B2 Debt schedule; B5:B8 Opening debt, Borrowing, Repayment, Closing debt.
+Statements: B2 Forecast statements; B6 Income statement; B12 Balance sheet; B18 Cash flow.
+Outputs: B2 Planning outputs; B5:B7 Revenue, Operating profit, Ending cash.
+Checks: B2 Model checks; B4 Check; B5:B7 Historical-to-opening tie, Balance sheet difference, Cash movement difference. Check-result cells remain blank.
+
+Review the tab order, replace temporary date headings, confirm that the configuration entry reflects the installation actually used, and save the workbook.
+
+Verified course plan date: 2026-11-04

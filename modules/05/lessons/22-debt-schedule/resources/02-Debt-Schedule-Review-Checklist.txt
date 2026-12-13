@@ -1,0 +1,18 @@
+Financial Modeling and Forecasting in Excel — Lesson 22: Debt schedule
+Resource: Debt Schedule Review Checklist
+Purpose: Supports a focused review of debt movements, timing, interest, and roll-forward integrity.
+
+1. Confirm that each facility has its own opening balance, annual interest rate, movement timing, repayment amount, and first repayment date.
+2. Confirm that the first forecast beginning balance links to the controlled opening balance.
+3. Confirm that every later beginning balance equals the previous period's ending balance.
+4. Confirm that borrowings are shown explicitly and entered using the schedule's chosen sign convention.
+5. Confirm that repayments are shown explicitly and cannot exceed the available principal balance.
+6. Confirm that ending balance equals beginning balance plus borrowings minus repayments.
+7. Confirm that the interest formula uses the documented balance, annual rate, period conversion, and movement timing.
+8. Confirm that interest changes principal only when the documented terms require capitalization.
+9. Confirm that every facility-level roll-forward check equals zero.
+10. Confirm that every total-debt roll-forward check equals zero.
+11. Compare facility-level checks with total checks so offsetting errors cannot hide inside the total.
+12. Confirm that every modeled debt balance has an explained movement.
+
+Verified course plan date: 2026-11-04

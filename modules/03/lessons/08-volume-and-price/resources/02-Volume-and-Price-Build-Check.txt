@@ -1,0 +1,16 @@
+Financial Modeling and Forecasting in Excel — Lesson 8: Volume and price
+Resource: Volume and Price Build Check
+Purpose: Use this after building a revenue schedule to confirm that its drivers, formulas, and units are clear and responsive.
+
+1. Each volume row names the product or service being counted.
+2. Each volume row states a concrete unit such as units, hours, or transactions.
+3. Each price row uses a unit that matches its volume row, such as dollars per unit or dollars per hour.
+4. Each product or service revenue formula multiplies its own volume by its own price.
+5. Revenue results are calculated before different products are added together.
+6. Monthly prices are not summed in the full-year column.
+7. Changing one volume assumption changes only its related revenue and downstream totals.
+8. Changing one price assumption changes only its related revenue and downstream totals.
+9. Formula cells contain formulas rather than typed revenue results.
+10. A manual spot-check of one period agrees with the Excel result.
+
+Verified course plan date: 2026-11-04

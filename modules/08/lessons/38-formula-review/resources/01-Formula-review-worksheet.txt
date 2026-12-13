@@ -1,0 +1,20 @@
+Financial Modeling and Forecasting in Excel — Lesson 38: Formula review
+Resource: Formula review worksheet
+Purpose: A reusable audit record and a reproducible illustrative calculation extract.
+
+Illustrative workbook setup
+Create sheets named Assumptions, Revenue, Costs, Statements, and Audit. On each calculation sheet, put Q1 2027, Q2 2027, Q3 2027, Q4 2027 in E4:H4.
+
+Assumptions: D6 = Cost per unit; E6:H6 = 12, 12, 12, 12.
+Revenue: D6 = Units; E6:H6 = 100, 110, 120, 130. D7 = Price per unit; E7:H7 = 25, 25, 25, 25. D8 = Revenue; E8 = =E6*E7; F8 = 2750; G8 = =G6*G7; H8 = =H6*H7.
+Costs: D6 = Unit-linked cost; E6 = =Revenue!E6*Assumptions!E6; F6 = =Revenue!F6*Assumptions!F6; G6 = =Revenue!F6*Assumptions!G6; H6 = =Revenue!H6*Assumptions!H6.
+Statements: D8 = Operating contribution; E8 = =Revenue!E8-Costs!E6; F8 = =Revenue!F8-Costs!F6; G8 = =Revenue!G8-Costs!G6; H8 = =Revenue!H8-Costs!G6.
+
+Audit columns: ID | Cell | Type | Observed | Expected pattern | Evidence and effect | Status.
+01 | Costs!G6 | Period reference | =Revenue!F6*Assumptions!G6 | G-quarter units | 1,320 displayed; 1,440 using G-quarter units | Review
+02 | Revenue!F8 | Constant in calculation | 2750 | Units × price in F column | Matches today; does not follow driver changes | Review
+03 | Statements!H8 | Wrong-period link | =Revenue!H8-Costs!G6 | H-quarter cost reference | G and H costs differ by 240 | Review
+
+Repeatable inspection: Identify each block’s input and calculation rows. Compare formulas across periods, including first, middle, last, and unusual cells. Select only a calculation range before using Go To Special > Constants > Numbers. Trace material links to their source cells. Record each observation, expected pattern, evidence, possible effect, and review status separately. Preserve the original formula while documenting a finding.
+
+Verified course plan date: 2026-11-04

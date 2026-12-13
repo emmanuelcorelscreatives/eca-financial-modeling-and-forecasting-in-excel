@@ -1,0 +1,17 @@
+Financial Modeling and Forecasting in Excel — Lesson 19: Challenge and review: Costs and operating profit
+Resource: Volume and hiring review practice sheet
+Purpose: A reproducible cell map and two comparison blocks for practicing the controlled changes in a copy of the case workbook.
+
+Use one forecast-quarter column, B, on sheets named Inputs, Revenue, Headcount, Costs, Profit, Capex, and Review. Work in a copy.
+
+Inputs values: B4 volume = 1000; B5 price per unit = 100; B6 variable cost per unit = 40; B7 fixed expense = 8000; B8 quarterly salary per employee = 12000; B9 starting employees = 2; B10 planned hires = 0; B11 planned capex = 15000; B12 step-cost volume threshold = 1200; B13 step cost = 5000.
+
+Schedule formulas: Revenue!B4 =Inputs!B4; Revenue!B5 =Inputs!B5; Revenue!B6 =B4*B5. Headcount!B4 =Inputs!B9; Headcount!B5 =Inputs!B10; Headcount!B6 =SUM(B4:B5); Headcount!B7 =Inputs!B8; Headcount!B8 =B6*B7. Costs!B4 =Revenue!B4; Costs!B5 =Inputs!B6; Costs!B6 =B4*B5; Costs!B7 =Inputs!B7; Costs!B8 =Headcount!B8; Costs!B9 =IF(B4>=Inputs!B12,Inputs!B13,0); Costs!B10 =SUM(B6:B9). Profit!B4 =Revenue!B6; Profit!B5 =Costs!B6; Profit!B6 =B4-B5; Profit!B7 =SUM(Costs!B7:Costs!B9); Profit!B8 =B6-B7. Capex!B4 =Inputs!B11.
+
+Review volume block: A4:E4 = Measure | Before | Expected after | Observed after | Check. A5:A11 = Units | Revenue | Variable cost | Salary | Total operating cost | Operating profit | Capex. B5:B11 = 1000 | 100000 | 40000 | 24000 | 72000 | 28000 | 15000. Expected formulas: C5 =B5+100; C6 =B6+(C5-B5)*Inputs!B5; C7 =B7+(C5-B5)*Inputs!B6; C8 =B8; C9 =B9+(C7-B7); C10 =B10+(C6-B6)-(C9-B9); C11 =B11. Observed links: D5 =Inputs!B4; D6 =Revenue!B6; D7 =Costs!B6; D8 =Headcount!B8; D9 =Costs!B10; D10 =Profit!B8; D11 =Capex!B4. In E5 enter =IF(D5=C5,"PASS","CHECK") and fill through E11.
+
+While Inputs!B4 is still 1000, rehearse the fault by replacing Costs!B6 with the literal 40000. Change Inputs!B4 to 1100. Find the failed checks, restore Costs!B6 to =B4*B5, and confirm all seven checks read PASS. Copy D5:D11 and paste values into the same cells before the next edit.
+
+Review hiring block: A14:E14 repeats the first block's headings. A15:A21 = Employees | Revenue | Variable cost | Salary | Total operating cost | Operating profit | Capex. B15:B21 = 2 | 110000 | 44000 | 24000 | 76000 | 34000 | 15000. Expected formulas: C15 =B15+1; C16 =B16; C17 =B17; C18 =B18+Inputs!B8; C19 =B19+(C18-B18); C20 =B20-(C19-B19); C21 =B21. Observed links: D15 =Headcount!B6; D16 =Revenue!B6; D17 =Costs!B6; D18 =Headcount!B8; D19 =Costs!B10; D20 =Profit!B8; D21 =Capex!B4. In E15 enter =IF(D15=C15,"PASS","CHECK") and fill through E21. Change Inputs!B10 from 0 to 1. Confirm every check reads PASS, paste D15:D21 back as values, and save the copy.
+
+Verified course plan date: 2026-11-04

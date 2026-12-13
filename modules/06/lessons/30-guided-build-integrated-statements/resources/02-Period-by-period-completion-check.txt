@@ -1,0 +1,7 @@
+Financial Modeling and Forecasting in Excel — Lesson 30: Guided build: Integrated statements
+Resource: Period-by-period completion check
+Purpose: A short review before saving the integrated baseline. Save-copy and automatic-calculation controls are documented by Microsoft. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/save-a-copy-of-a-workbook-to-your-computer?utm_source=openai))
+
+For the opening column: confirm the historical asset, liability, and equity mapping; confirm no required opening source is blank; confirm the opening balance difference is within the chosen tolerance. For every forecast column: confirm source links point to that period and use consistent units; distinguish ending balances from period movements; confirm all required source cells are populated; inspect operating, investing, and financing cash flow; inspect the cash movement, balance difference, debt, property, and equity checks; investigate any spreadsheet error or REVIEW status. Confirm formula references still point to the correct periods in the first and last copied columns. Set calculation to Automatic and save the reconciled copy as Integrated_baseline.xlsx. Do not use a balancing cash or equity plug.
+
+Verified course plan date: 2026-11-04

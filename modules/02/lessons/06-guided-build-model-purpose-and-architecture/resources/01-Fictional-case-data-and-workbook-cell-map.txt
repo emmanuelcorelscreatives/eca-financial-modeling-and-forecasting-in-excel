@@ -1,0 +1,99 @@
+Financial Modeling and Forecasting in Excel — Lesson 6: Guided build: Model purpose and architecture
+Resource: Fictional case data and workbook cell map
+Purpose: Provides the complete fictional case figures, planning conventions, paste ranges, and exact formulas used in the guided build.
+
+CASE BRIEF — fictional parts business. Planning question: How much cash and financing might the business need over the next twelve months? Historical cutoff and opening balance date: September 30, 2026. Forecast reporting periods: October 2026 through September 2027, monthly. Monetary amounts are whole US dollars, not thousands; volume is units. All historical figures and supporting controls below are fictional case inputs.
+
+READ ME: Enter these label/value pairs in Readme!A1:B7:
+A1 Fictional parts business
+A2 Planning question | B2 How much cash and financing might the business need?
+A3 Historical cutoff | B3 September 30, 2026
+A4 Forecast start | B4 October 2026
+A5 Forecast end | B5 September 2027
+A6 Reporting cadence | B6 Monthly
+A7 Amounts | B7 Whole US dollars
+
+SOURCE_HISTORy PERFORMANCE BLOCK: Paste the following tab-separated block into Source_History!A1. Columns B and C have different reporting periods.
+Metric	Twelve months ended Sep 30 2026	Sep 2026
+Units sold	12000	1100
+Average realized price per unit	100	100
+Revenue	1200000	110000
+Cost of goods sold	720000	66000
+Gross profit	480000	44000
+Operating expense	300000	28000
+Operating profit	180000	16000
+Interest expense	20000	1600
+Profit before tax	160000	14400
+Tax expense	40000	3600
+Net profit	120000	10800
+
+SOURCE_HISTORY BALANCE AND CONTROLS BLOCK: Paste the following tab-separated block into Source_History!A15. Keep its blank row 27 in place. Control figures represent separate fictional case records; do not add them to the balance sheet.
+Opening balance sheet	As of Sep 30 2026
+Line item	Amount
+Cash	80000
+Receivables	150000
+Inventory	100000
+Net fixed assets	270000
+Reported total assets	600000
+Payables	100000
+Debt	200000
+Paid-in capital	180000
+Retained earnings	120000
+Reported total liabilities and equity	600000
+
+Supporting controls	As of Sep 30 2026
+Cash control	80000
+Receivables ledger	150000
+Inventory valuation	100000
+Payables ledger	100000
+Debt statement	200000
+
+ASSUMPTIONS: Paste this tab-separated block into Assumptions!A1. Widen columns as needed. These are planning conventions, not forecasts.
+Driver	Value	Unit	Source	Owner	Rationale
+Planning horizon	Oct 2026–Sep 2027	12 months	Case brief	Planning lead	Matches the twelve-month financing question
+Reporting cadence	Monthly	Calendar month	Case brief	Planning lead	Shows when a funding need occurs
+Money convention	US dollars	Whole US dollars	Case brief	Planning lead	Keeps inputs and outputs on one scale
+Sales volume definition	Units sold	Units	Case history	Planning lead	Makes the historical volume measure explicit
+
+BASELINE: Enter 'Opening balances — Sep 30 2026' in A1. Enter the following labels in column A and formulas in column B. A blank row is intentional wherever a row number is skipped.
+A4 Cash | B4 =Source_History!B17
+A5 Receivables | B5 =Source_History!B18
+A6 Inventory | B6 =Source_History!B19
+A7 Net fixed assets | B7 =Source_History!B20
+A8 Calculated total assets | B8 =SUM(B4:B7)
+A10 Payables | B10 =Source_History!B22
+A11 Debt | B11 =Source_History!B23
+A12 Paid-in capital | B12 =Source_History!B24
+A13 Retained earnings | B13 =Source_History!B25
+A14 Calculated total liabilities and equity | B14 =SUM(B10:B13)
+A16 Balance difference | B16 =B8-B14
+A17 Asset total versus reported | B17 =B8-Source_History!B21
+A18 Liabilities and equity versus reported | B18 =B14-Source_History!B26
+A20 Cash versus control | B20 =B4-Source_History!B29
+A21 Receivables versus ledger | B21 =B5-Source_History!B30
+A22 Inventory versus valuation | B22 =B6-Source_History!B31
+A23 Payables versus ledger | B23 =B10-Source_History!B32
+A24 Debt versus statement | B24 =B11-Source_History!B33
+A26 Twelve-month revenue | B26 =Source_History!B4
+A27 Twelve-month units | B27 =Source_History!B2
+A28 Twelve-month average realized price per unit | B28 =Source_History!B3
+A29 September revenue | B29 =Source_History!C4
+A30 September units | B30 =Source_History!C2
+A31 September average realized price per unit | B31 =Source_History!C3
+A33 Twelve-month revenue versus units times price | B33 =B26-B27*B28
+A34 September revenue versus units times price | B34 =B29-B30*B31
+A35 Twelve-month gross profit difference | B35 =Source_History!B6-(Source_History!B4-Source_History!B5)
+A36 Twelve-month operating profit difference | B36 =Source_History!B8-(Source_History!B6-Source_History!B7)
+A37 Twelve-month profit before tax difference | B37 =Source_History!B10-(Source_History!B8-Source_History!B9)
+A38 Twelve-month net profit difference | B38 =Source_History!B12-(Source_History!B10-Source_History!B11)
+A39 September gross profit difference | B39 =Source_History!C6-(Source_History!C4-Source_History!C5)
+A40 September operating profit difference | B40 =Source_History!C8-(Source_History!C6-Source_History!C7)
+A41 September profit before tax difference | B41 =Source_History!C10-(Source_History!C8-Source_History!C9)
+A42 September net profit difference | B42 =Source_History!C12-(Source_History!C10-Source_History!C11)
+A44 Baseline status | B44 =IF(AND(COUNT(B16:B24,B33:B42)=18,SUMSQ(B16:B24,B33:B42)=0),"PASS","REVIEW")
+
+MONTHLY WORKSPACE: Schedules!A2 Period start; Schedules!B2 =DATE(2026,10,1); Schedules!C2 =EDATE(B2,1). Fill C2 across through M2 and display B2:M2 as month and year. Leave financial schedule cells blank. Outputs!A1 Planning question; Outputs!B1 How much cash and financing might the business need?; Outputs!A2 Reporting period; Outputs!B2 Oct 2026–Sep 2027. Leave decision results blank. Checks!A2 Historical baseline; Checks!B2 =Baseline!B44. Save as Case_Model_Stage1.xlsx.
+
+EXPECTED ARITHMETIC FOR THE GIVEN CASE INPUTS: Calculated assets and calculated liabilities and equity each equal 600000. All eighteen Baseline difference cells equal zero, so B44 evaluates to PASS. These are expected results to compare against Excel, not values to type over formulas.
+
+Verified course plan date: 2026-11-04

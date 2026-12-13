@@ -1,0 +1,34 @@
+Financial Modeling and Forecasting in Excel — Lesson 40: Dashboard
+Resource: Dashboard practice extract and worksheet recipe
+Purpose: Provides fictional, internally consistent figures and exact cell formulas for following the dashboard demonstration.
+
+Create or map these sheets within a practice workbook. Dates in Model row 2 must be Excel dates, not text. The figures are fictional practice values, in dollars unless labeled units.
+
+Assumptions!B2: Base
+
+Model cells A2:G7, tab-separated:
+Month end	1/31/2027	2/28/2027	3/31/2027	4/30/2027	5/31/2027	6/30/2027
+Units	100	105	110	112	117	122
+Price per unit	200	200	200	200	200	200
+Revenue	20000	21000	22000	22400	23400	24400
+Operating profit	2000	2200	2400	2400	2700	2800
+Pre-funding cash	12000	9500	6800	4000	1500	-1200
+
+Dashboard formulas and labels:
+A2 Scenario; B2 =Assumptions!B2
+A3 Report month; B3 select an actual date from the named range ReportPeriods, referring to =Model!$B$2:$G$2
+A5 Units; B5 =XLOOKUP($B$3,Model!$B$2:$G$2,Model!$B$3:$G$3)
+A6 Price per unit; B6 =XLOOKUP($B$3,Model!$B$2:$G$2,Model!$B$4:$G$4)
+A7 Revenue; B7 =XLOOKUP($B$3,Model!$B$2:$G$2,Model!$B$5:$G$5)
+A8 Operating profit; B8 =XLOOKUP($B$3,Model!$B$2:$G$2,Model!$B$6:$G$6)
+A9 Pre-funding cash; B9 =XLOOKUP($B$3,Model!$B$2:$G$2,Model!$B$7:$G$7)
+A10 Cash runway; B10 =LET(k,XMATCH(B3,Model!B2:G2),hit,IFERROR(XMATCH(1,(Model!B2:G2>B3)*(Model!B7:G7<0)),0),IF(B9<0,"Already negative",IF(hit=0,"No shortfall through "&TEXT(Model!G2,"mmm yyyy"),hit-k-1&" full months; shortfall "&TEXT(INDEX(Model!B2:G2,1,hit),"mmm yyyy"))))
+A11 Maximum funding gap, Jan–Jun; B11 =MAX(0,-MIN(Model!B7:G7))
+A12 Funding flag; B12 =IF(B11>0,"Funding needed in horizon","No modeled gap in horizon")
+K2 Month end; K3 =TRANSPOSE(Model!B2:G2)
+L2 Pre-funding cash; L3 =TRANSPOSE(Model!B7:G7)
+Select K2:L8 as the source for a two-dimensional line chart. Excel for Microsoft 365 or Excel 2024 supports the TRANSPOSE spill and the functions used in the runway formula.
+
+Excel feature references for adapting the worksheet: XLOOKUP’s default exact match ([support.microsoft.com](https://support.microsoft.com/en-us/excel/functions/xlookup-function?utm_source=openai)); named-range drop-down lists ([support.microsoft.com](https://support.microsoft.com/en-gb/excel/get-started/create-a-drop-down-list?utm_source=openai)); LET variables ([support.microsoft.com](https://support.microsoft.com/en-us/excel/functions/let-function?utm_source=openai)); selecting data for a line chart ([support.microsoft.com](https://support.microsoft.com/en-us/excel/select-data-for-a-chart?utm_source=openai)); number formats that change display without changing cell values ([support.microsoft.com](https://support.microsoft.com/en-us/excel/format-numbers?utm_source=openai)).
+
+Verified course plan date: 2026-11-04

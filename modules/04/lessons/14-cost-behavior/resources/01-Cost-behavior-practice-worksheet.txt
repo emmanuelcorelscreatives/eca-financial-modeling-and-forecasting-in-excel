@@ -1,0 +1,36 @@
+Financial Modeling and Forecasting in Excel — Lesson 14: Cost behavior
+Resource: Cost behavior practice worksheet
+Purpose: Recreate the illustrative three-month Excel example and check its cost responses.
+
+Workbook setup: Use worksheets named Revenue, Assumptions, and Costs. On Revenue, enter Jan 2027, Feb 2027, Mar 2027 in C3:E3; enter Units shipped in A8 and 800, 1000, 1250 in C8:E8.
+
+On Assumptions, use columns A:D for Assumption, Value, Unit, Planning basis. Enter these rows:
+2 | Fulfillment per shipped unit | 2.40 | $/shipped unit | Planning rate per shipped unit
+3 | Warehouse lease | 3200 | $/month | Flat monthly lease for planned range
+4 | Included capacity | 1000 | shipped units/month | Included with the lease
+5 | Extra block size | 500 | shipped units/block | Partial additional block billed in full
+6 | Extra block charge | 750 | $/block/month | Monthly charge per additional block
+
+On Costs, use Jan 2027, Feb 2027, Mar 2027 in C3:E3. Put these names in column A and units in column B: row 4 Units shipped | units; row 6 Fulfillment | $/month; row 7 Warehouse lease | $/month; row 8 Extra blocks | blocks; row 9 Overflow service | $/month; row 11 Total modeled costs | $/month.
+
+Enter each formula in column C and fill right through column E:
+C4 =Revenue!C8
+C6 =C4*Assumptions!$B$2
+C7 =Assumptions!$B$3
+C8 =MAX(0,ROUNDUP((C4-Assumptions!$B$4)/Assumptions!$B$5,0))
+C9 =C8*Assumptions!$B$6
+C11 =C6+C7+C9
+
+Calculated checks for Jan | Feb | Mar:
+Units shipped: 800 | 1000 | 1250
+Fulfillment: 1920 | 2400 | 3000
+Warehouse lease: 3200 | 3200 | 3200
+Extra blocks: 0 | 0 | 1
+Overflow service: 0 | 0 | 750
+Total modeled costs: 5120 | 5600 | 6950
+
+Practice changes, one at a time: Set Assumptions!B2 to 3.00; totals should be 5600 | 6200 | 7700. Restore 2.40. Set Assumptions!B4 to 1300; totals should be 5120 | 5600 | 6200. Restore 1000.
+
+Method references: Variable costs change with an activity driver, while fixed costs remain constant in total within an applicable range. ([openstax.org](https://openstax.org/books/principles-managerial-accounting/pages/2-2-identify-and-apply-basic-cost-behavior-patterns?trk=article-ssr-frontend-pulse_little-text-block)) Step costs change at activity thresholds. ([openstax.org](https://openstax.org/books/principles-managerial-accounting/pages/2-2-identify-and-apply-basic-cost-behavior-patterns?trk=article-ssr-frontend-pulse_little-text-block)) Excel ROUNDUP with zero decimal places rounds a positive partial block to a whole block. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/functions/roundup-function?ad=us&rs=en-us&ui=en-us)) Excel adjusts relative references when formulas are filled and preserves absolute references. ([support.microsoft.com](https://support.microsoft.com/en-gb/excel/get-started/overview-of-formulas-in-excel?wt.mc_id=otc_excel)) The fill handle can copy a formula into adjacent cells. ([support.microsoft.com](https://support.microsoft.com/en-gb/excel/fill-a-formula-down-into-adjacent-cells))
+
+Verified course plan date: 2026-11-04

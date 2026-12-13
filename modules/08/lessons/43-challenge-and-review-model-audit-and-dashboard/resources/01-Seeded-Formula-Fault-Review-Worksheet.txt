@@ -1,0 +1,77 @@
+Financial Modeling and Forecasting in Excel — Lesson 43: Challenge and review: Model audit and dashboard
+Resource: Seeded Formula Fault Review Worksheet
+Purpose: Provide a reusable record for detecting, correcting, validating, and interpreting a formula fault without losing the original evidence.
+
+FORMULA FAULT REVIEW WORKSHEET
+
+1. REVIEW CONTEXT
+Workbook version:
+Reviewer:
+Review date:
+Active scenario:
+Reporting horizon:
+Calculation mode:
+
+2. FAILED CHECK
+Check name:
+Observed result:
+Expected result:
+Variance:
+Allowed threshold:
+Initial status:
+Units used by both results:
+
+3. SOURCE TRACE
+Audit check cell:
+Reported-output cell:
+Source-schedule sheet:
+Source row or metric:
+Documented output definition:
+
+4. FAULT EVIDENCE
+Original formula:
+Range or reference used by the original formula:
+Required range or reference:
+Periods omitted or incorrectly included:
+Other evidence that supports the diagnosis:
+
+5. CORRECTION
+Corrected formula:
+Reason this is the smallest justified correction:
+Underlying assumptions changed? Yes / No
+Underlying schedule formulas changed? Yes / No
+
+6. VALIDATION
+Observed result after correction:
+Expected result after correction:
+Variance after correction:
+Check status after correction:
+Overall audit status:
+Related dashboard status:
+Related chart or table agrees? Yes / No
+Integrated-statement checks remain valid? Yes / No
+
+7. REVISED CONCLUSION
+Scenario:
+Reporting horizon:
+Material assumptions:
+Corrected observation:
+Decision-relevant interpretation:
+Result limitation or dependency:
+
+COMPLETED CASE EXAMPLE
+Check name: Dashboard minimum cash
+Observed result before correction: $35,000
+Expected result: ($40,000)
+Variance before correction: $75,000
+Original formula: =MIN('07_Cash Flow'!G32:N32)
+Fault: The dashboard range stopped at Aug-27 and omitted Sep-27 through Dec-27.
+Corrected formula: =MIN('07_Cash Flow'!G32:R32)
+Observed result after correction: ($40,000)
+Variance after correction: $0
+Check status after correction: PASS
+Overall audit status: PASS
+Underlying assumptions changed: No
+Revised conclusion: Under the Base scenario, with 45-day customer collections, 30-day supplier payments, planned capital expenditure, and no new borrowing, closing cash turns negative in Sep-27, reaches a minimum of ($40,000), and returns to positive cash in Nov-27. The model indicates a temporary pre-financing cash shortfall within the Jan-27 to Dec-27 reporting horizon.
+
+Verified course plan date: 2026-11-04

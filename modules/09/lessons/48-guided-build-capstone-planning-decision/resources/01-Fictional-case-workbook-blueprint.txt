@@ -1,0 +1,20 @@
+Financial Modeling and Forecasting in Excel — Lesson 48: Guided build: Capstone planning decision
+Resource: Fictional case workbook blueprint
+Purpose: A reproducible, internally consistent example for following the demonstration in Excel.
+
+Create sheets Guide, Inputs, Scenarios, Revenue, Costs, WorkingCap, Debt, Statements, Checks, Evidence, Decisions, Handover. Money is USD thousands; columns C:F are 2026 Q1–Q4. These are fictional exercise inputs, not company data.
+
+Inputs!B2 = Base initially. Inputs!C3:F3 units = 100,110,120,130. Rows 4:8, copied across C:F: price 1; variable cost per unit 0.4; fixed operating cost 35; depreciation 2; interest 1. Inputs!C9 = INDEX(Scenarios!C$3:C$4,MATCH($B$2,Scenarios!$B$3:$B$4,0)); copy across to F9. Rows 10:16, copied across C:F: closing receivables rate 0.2; closing inventory 15; closing payables rate 0.25; tax rate 0; new borrowing 0; debt repayment 0; minimum cash 50. Inputs!B17:B23 opening cash 30, receivables 20, inventory 15, equipment 40, payables 12, debt 28, equity 65. Inputs!B26 = SUM(B17:B20)-SUM(B21:B23); expected 0.
+
+Scenarios!B3 = Base; B4 = Shift. Scenarios!C3:F3 = 5,5,5,5; C4:F4 = 2,8,5,5. Document Shift as a proposed timing change, subject to operations approval.
+
+Revenue!C3 = Inputs!C3; C4 = Inputs!C4; C5 = C3*C4. Copy C3:C5 across to F.
+Costs!C3 = Revenue!C3*Inputs!C5; C4 = Inputs!C6; C5 = Inputs!C7; C6 = Inputs!C8; C7 = Inputs!C9. Copy C3:C7 across.
+WorkingCap!C3 = Revenue!C5*Inputs!C10; C4 = Inputs!C11; C5 = Costs!C3*Inputs!C12. Copy C3:C5 across.
+Debt!B3 = Inputs!B22. Debt!C4 = Inputs!C14; C5 = Inputs!C15; C3 = B3+C4-C5. Copy C3:C5 across; in D3 and later the preceding-column debt closing balance supplies the opening balance.
+
+Statements, first-quarter formulas: C3 = Revenue!C5; C4 = Costs!C3; C5 = C3-C4; C6 = Costs!C4; C7 = Costs!C5; C8 = C5-C6-C7; C9 = Costs!C6; C10 = C8-C9. C11 = WorkingCap!C3; C12 = WorkingCap!C4; C13 = WorkingCap!C5; C14 = Inputs!B20+Costs!C7-C7; C15 = Debt!C3; C16 = Inputs!B23+C10. C17 = C10+C7-(C11-Inputs!B18)-(C12-Inputs!B19)+(C13-Inputs!B21). C18 = -Costs!C7; C19 = Debt!C4-Debt!C5; C20 = SUM(C17:C19); C21 = Inputs!B17; C22 = C21+C20; C23 = SUM(C22,C11,C12,C14); C24 = SUM(C13,C15,C16); C25 = C23-C24; C26 = C22-C21-C20; C27 = C22-Inputs!C16. Copy C3:C27 across to F, then replace prior-period-dependent formulas in D:F: D14 = C14+Costs!D7-D7; D16 = C16+D10; D17 = D10+D7-(D11-C11)-(D12-C12)+(D13-C13); D21 = C22. Fill those four D formulas rightward. Tax is zero in this fictional case; for a different tax assumption, add the tax calculation and its statement and cash links before relying on the result.
+
+Checks!C3 = Statements!C25; C4 = Statements!C26; C5 = Statements!C27; C7 = MAX(ABS(C3),ABS(C4)); C8 = IF(C7<0.000001,"PASS","REVIEW"). Copy C3:C8 across, leaving C6:F6 unused. With Base selected, Statements!C22:F22 should be 47,71,101,137; first-quarter balance and cash checks should be 0. With Shift selected, closing cash should be 50,71,101,137; balance and cash checks should still be 0. A passing arithmetic check does not establish that an assumption or operational proposal is sound.
+
+Verified course plan date: 2026-11-04

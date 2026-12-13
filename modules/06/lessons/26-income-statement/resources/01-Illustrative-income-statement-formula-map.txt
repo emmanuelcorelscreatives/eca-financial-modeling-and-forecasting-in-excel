@@ -1,0 +1,7 @@
+Financial Modeling and Forecasting in Excel — Lesson 26: Income statement
+Resource: Illustrative income-statement formula map
+Purpose: Provide the example source values and exact Q1 formulas for practicing the links.
+
+Use four aligned quarter columns, B:E. Revenue!B6:E6 = 100000, 110000, 105000, 120000. Costs!B10:E10 = 40000, 44000, 42000, 48000; Costs!B11:E11 = 28000, 29000, 30000, 31000; Costs!B12:E12 = 15000, 16000, 17000, 18000. Costs!B20 = Revenue!B6-SUM(Costs!B10:B12); fill this existing-schedule example across to E20. Financing!B16:E16 = 2000, 2200, 2400, 2600. Assumptions!B4 = 25%. On Income Statement, enter B5 =Revenue!B6; B6 =-Costs!B10; B7 =SUM(B5:B6); B8 =-Costs!B11; B9 =-Costs!B12; B10 =SUM(B7:B9); B11 =-Financing!B16; B12 =SUM(B10:B11); B13 =-MAX(0,B12)*Assumptions!$B$4; B14 =SUM(B12:B13); B16 =B10-Costs!B20. Fill each income-statement formula right through column E. Excel supports references to cells on other worksheets, adjusts relative references when formulas are filled, and retains absolute references such as $B$4. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/consolidate-data-in-multiple-worksheets?utm_source=openai))
+
+Verified course plan date: 2026-11-04

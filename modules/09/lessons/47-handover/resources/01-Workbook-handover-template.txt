@@ -1,0 +1,59 @@
+Financial Modeling and Forecasting in Excel — Lesson 47: Handover
+Resource: Workbook handover template
+Purpose: Copyable fields and procedures for the workbook operator and reviewer.
+
+WORKBOOK IDENTITY
+Working file: [exact filename and location]
+Business question: [copy from approved planning scope]
+Forecast reporting period: [first period through final period]
+Historical input cutoff: [date]
+Confirmed by and date: [person; date]
+
+TESTED ENVIRONMENT
+Platform and Excel product: [record from tested installation]
+Excel version and build: [record from File > Account > About Excel]
+Test date and operator: [date; person]
+External links, queries, or other required dependencies: [describe only those present; otherwise record assessed status]
+Calculation procedure: [record the workbook's approved setting and calculation step]
+
+UPDATE ORDER
+1. Open the recorded known-good file and save a dated working copy. Never overwrite the known-good file.
+2. Confirm reporting period, source cutoff, source owner, and units.
+3. Update designated historical inputs and assumptions only. Record each changed range, source date, reason, operator, and approver.
+4. Follow the documented calculation procedure. If the workbook has an approved external-data refresh, follow its specific instructions.
+5. Review every period of every required check. Record result, review date, and reviewer.
+6. If a check fails, stop release. Preserve the working file; record the failing period and investigate.
+7. After all required checks pass and approval is recorded, save a separate dated known-good copy. Record its exact location.
+
+REQUIRED CHECK RECORD
+Check | Period reviewed | Result: Pass / Fail / Not run | Date | Reviewer | Failure note
+Historical reconciliation | | Not run | | |
+Balance-sheet check | | Not run | | |
+Cash-movement reconciliation | | Not run | | |
+Scenario checks | | Not run | | |
+Other workbook-specific checks | | Not run | | |
+
+OWNERSHIP
+Model owner; formula and structure approval: [person]
+Input owner; source figures and units: [person]
+Reviewer; checks and release approval: [person]
+Protected-sheet access contact, if applicable: [person or approved access location; no password]
+
+CHANGE LOG
+Working filename | Input cutoff | Changed range | Source and units | Reason | Operator | Reviewer | Check results | Release decision
+[add one dated row per update]
+
+RELEASE AND RECOVERY
+Current working filename and location: [record]
+Last known-good filename and location: [record only after checks and approval]
+Known-good check date and approving reviewer: [record]
+On failure: preserve failed copy; open known-good file; make a fresh working copy; reapply accountable changes; rerun checks.
+Recovery log: recovered version | reason | operator | date | rerun-check results
+
+OPEN ISSUES AND IMPROVEMENT
+Issue | Decision impact | Owner | Next action | Review date | Status
+[enter assessed issues, or Review pending if assessment has not happened]
+Proposed next improvement: [specific change]
+Improvement status: Proposed / In progress / Built and tested
+
+Verified course plan date: 2026-11-04
